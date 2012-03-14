@@ -1,6 +1,7 @@
 solr/conf/schema.xml
 
-=<field name="key" type="string" indexed="true" stored="true" required="true" /> 
+=
+<field name="key" type="string" indexed="true" stored="true" required="true" /> 
    
 <field name="originating_source" type="string" indexed="true" stored="true"/>
    
