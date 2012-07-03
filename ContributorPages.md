@@ -18,7 +18,7 @@ Also included are a print-view of the institutional page (which removes the head
 
 To be tagged as a contributor page, a data source must identify itself as the responsible owner for that institution. Although it is understood that in certain circumstances an institution may have more than one data source, at this time, the data source is the top-most element in our information model, hence this approach. 
 
-[[http://services.ands.org.au/documentation/img/institutional_page_management.png|framefloat|align=right|width=375px]]
+[[http://services.ands.org.au/documentation/img/institutional_page_management.png|frame|float|align=right|width=375px]]
 A new section has been added to the Data Source Edit screen which allows users to manage properties of their data source with respect to this new functionality. The new section will list all groups which are identified as being part of the data source (i.e. all distinct group attributes in records belonging to the data source). 
 
 The user can then choose to enable Institutional Pages. If "Automatic" is selected, a number of registry objects will be created within the data source with keys like "Institution:<group name>". If "Manual" is selected, the user can manually tag existing records to be displayed as institutional pages. 
