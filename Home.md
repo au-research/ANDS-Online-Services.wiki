@@ -3,14 +3,14 @@ ANDS Online Services Documentation
 
 ## Changelogs / Technical Release Notes ##
 
-* [Release 8 Changelog](wiki/Release8Changelog)
+* [Release 8 Changelog](Release8Changelog)
 
 
 ## Installation & Configuration Guide ##
 
-* [Installing ANDS Online Services for the first time](wiki/FirstTimeInstallation)
-* [Upgrading to Release 8](wiki/UpgradingToRelease8)
-* [Configuring your global_config.php](wiki/GlobalConfiguration)
+* [Installing ANDS Online Services for the first time](FirstTimeInstallation)
+* [Upgrading to Release 8](UpgradingToRelease8)
+* [Configuring your global_config.php](GlobalConfiguration)
 
 
 ## Further Support ##
