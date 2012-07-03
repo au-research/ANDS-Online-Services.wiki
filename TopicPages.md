@@ -43,10 +43,9 @@ The general structure of topic pages is static content on the left-hand side of 
 In the current configuration, the `"html"` attribute of the topic is (for brevity) not defined in the topics model array. Instead, the content for this field is fetched from `views/topics/<topicname>.php` where topicname is the same as the url_name of the topic. This content is loaded as a CodeIgniter view, so any valid CI code can be included here. 
 
 ## What is jswidget.js ##
-
+[[http://services.ands.org.au/documentation/img/jswidget_search.png|frame|alt=Example JSWidget output|align=right|float]]
 JSWidget is a proof of concept for dynamically generating RDA-styled HTML using very simple Javascript declaration (similar to how Google does its analytics/ads). Instead of users having to implement a complicated Javascript class to query SOLR, parse and format results, this work is handed off to an external Javascript which modifies its behaviours based on the variables defined in the caller's global environment. 
 
-[[http://services.ands.org.au/documentation/img/jswidget_search.png|frame|alt=Example JSWidget output|align=right|float]]
 This is best understood by example:
 ```
 // On the Calling Page (i.e. the topics view)
