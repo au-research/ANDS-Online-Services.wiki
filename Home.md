@@ -9,7 +9,7 @@ ANDS Online Services Documentation
 ## Installation & Configuration Guide ##
 
 * [Installing ANDS Online Services for the first time](wiki/FirstTimeInstallation)
-* [Upgrading between versions of ANDS Online Services](wiki/UpgradingYourVersion)
+* [Upgrading to Release 8](wiki/UpgradingToRelease8)
 * [Configuring your global_config.php](wiki/GlobalConfiguration)
 
 
