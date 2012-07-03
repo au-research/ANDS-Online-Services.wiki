@@ -10,7 +10,7 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
 
 * **Changes to Research Data Australia**
     * Implement a custom view for [Contributor Pages](wiki/ContributorPages) identified as parties with type='group'
-    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes [more information](wiki/VocabularyBrowser)
+    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes ([more information](wiki/VocabularyBrowser))
     * Implement [RSS & ATOM feeds](wiki/SubscriptionServices) to allow subscription to search results from RDA 
     * Addition of a license logo for supported license types (displayed under the "Access" block on RDA record view page
     * Implement enhanced facetted search capabilities to the RDA Search Page including:
@@ -22,7 +22,7 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
     
 *  **Changes to the ANDS Registry**
     * "Under the hood" enhancements:
-        * Implement a caching layer to store "enriched" RIFCS XML natively [more information](wiki/XMLStorageLayer)
+        * Implement a caching layer to store "enriched" RIFCS XML natively ([more information](wiki/XMLStorageLayer))
         * Implement a [background task manager](wiki/BackgroundTasks) to asynchronously offload computationally-intensive processing to Gearman
         * Enhance the process of adding a registry object to the registry so that a bare minimum of operations are applied synchronously (reducing loading time)
         * Add support for resolving vocabularies against a compliant Vocabulary Service ([more information](wiki/VocabularySupport))
@@ -35,6 +35,9 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
     * Implement an RSS feed for posting weekly updates to a configured Twitter account
     * Automatic generation of Contributor Pages for appropriately-configured data sources ([more information](wiki/ContributorPages))
     
+
+- - -
+
   
 **Release 7.3 Changes**
 
@@ -43,6 +46,9 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
     *  Add the name/title of relatedObjects on the Save/Preview Draft tab of the Add Registry Object screen
     *  Update the RIF-CS API to support RIFCS 1.3 schema
     *  Implement v1.1 of the ANDS DOI service (structured response support in XML/JSON with much more informative error reporting) ([documentation](http://ands.org.au/resource/cite-my-data-tech-doco-v1_1.pdf))
+
+
+- - - 
   
 
 **Release 7.2 Changes**
@@ -59,6 +65,10 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
     * Support special characters (umlauts, etc) in registry object descriptions
     * Add Registry Object screen now create an XML-compliant date when editing a harvested record (DB date format is not XML-compliant)
     * Add "notes" element to RDA Preview screens 
+
+
+- - -
+
     
 **Release 7.1 Changes**
 
