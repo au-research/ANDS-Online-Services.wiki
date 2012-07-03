@@ -7,7 +7,10 @@ See [SOLRSchemaLatest](wiki/SOLRSchemaLatest) instead.
 
 ### Release 7 ###
 
-```<?xml version="1.0" encoding="UTF-8" ?>
+[Direct Download](https://raw.github.com/au-research/ANDS-Online-Services/25edde3ea02ee84003d89275cea044aef68150da/registry/lib/solr_schema/schema_r7.xml)
+
+```
+<?xml version="1.0" encoding="UTF-8" ?>
 <!--
  Licensed to the Apache Software Foundation (ASF) under one or more
  contributor license agreements.  See the NOTICE file distributed with
@@ -626,4 +629,5 @@ See [SOLRSchemaLatest](wiki/SOLRSchemaLatest) instead.
  -->
 
 
-</schema>```
+</schema>
+```
