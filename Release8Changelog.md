@@ -9,31 +9,31 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
 **Release 8 Changes**
 
 * **Changes to Research Data Australia**
-    * Implement a custom view for [Contributor Pages](wiki/ContributorPages) identified as parties with type='group'
-    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes ([more information](wiki/VocabularyBrowser))
-    * Implement [RSS & ATOM feeds](wiki/SubscriptionServices) to allow subscription to search results from RDA 
+    * Implement a custom view for [Contributor Pages](ContributorPages) identified as parties with type='group'
+    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes ([more information](VocabularyBrowser))
+    * Implement [RSS & ATOM feeds](SubscriptionServices) to allow subscription to search results from RDA 
     * Addition of a license logo for supported license types (displayed under the "Access" block on RDA record view page
     * Implement enhanced facetted search capabilities to the RDA Search Page including:
         * Changing "Research Groups" to "Contributed By" (faceting by group attribute)
-        *   Addition of the "Licence" facet using inferred License "functional categories" ([more information](wiki/LicenseTypes))
-        *   Revised Subjects facet browser to support tree-based browsing of subject facets ([more information](wiki/VocabularySupport))
-    * Support new SEO-friendly URLs ([more information](wiki/SEOFriendlyURLs))
+        *   Addition of the "Licence" facet using inferred License "functional categories" ([more information](LicenseTypes))
+        *   Revised Subjects facet browser to support tree-based browsing of subject facets ([more information](VocabularySupport))
+    * Support new SEO-friendly URLs ([more information](SEOFriendlyURLs))
     * Implement additional "See Also" to query against the Datacite API ([more information](DataciteSeeAlso))
     
 *  **Changes to the ANDS Registry**
     * "Under the hood" enhancements:
-        * Implement a caching layer to store "enriched" RIFCS XML natively ([more information](wiki/XMLStorageLayer))
-        * Implement a [background task manager](wiki/BackgroundTasks) to asynchronously offload computationally-intensive processing to Gearman
+        * Implement a caching layer to store "enriched" RIFCS XML natively ([more information](XMLStorageLayer))
+        * Implement a [background task manager](BackgroundTasks) to asynchronously offload computationally-intensive processing to Gearman
         * Enhance the process of adding a registry object to the registry so that a bare minimum of operations are applied synchronously (reducing loading time)
-        * Add support for resolving vocabularies against a compliant Vocabulary Service ([more information](wiki/VocabularySupport))
+        * Add support for resolving vocabularies against a compliant Vocabulary Service ([more information](VocabularySupport))
         * Implement hashes for data source and registry object keys as well as SEO-friendly URL generation on an hourly maintenance task
     * Redevelop Manage My Records screen to provide more information in the metadata assessment workflow and better performance (using AJAX & SOLR to populate the screen)
     * Implement new metadata assessment reporting functionality including "levels" assigned to records meeting a minimum set of requirements
     * Implement graphical visualisation of metadata assessment reporting levels using Google Charts
     * Refactor the metadata assessment report view on the Save Draft/Preview tab on Add Registry Objects
-    * Implement a revised [Data Source Quality Report](wiki/DataSourceQualityReport) which will include a print-friendly breakdown of all registry objects by status and their quality level report 
+    * Implement a revised [Data Source Quality Report](DataSourceQualityReport) which will include a print-friendly breakdown of all registry objects by status and their quality level report 
     * Implement an RSS feed for posting weekly updates to a configured Twitter account
-    * Automatic generation of Contributor Pages for appropriately-configured data sources ([more information](wiki/ContributorPages))
+    * Automatic generation of Contributor Pages for appropriately-configured data sources ([more information](ContributorPages))
     
 
 - - -
@@ -42,7 +42,7 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
 **Release 7.3 Changes**
 
 * **Various Changes**
-    *  Addition of prototype "Topics" page to RDA ([more information](wiki/TopicPages))
+    *  Addition of prototype "Topics" page to RDA ([more information](TopicPages))
     *  Add the name/title of relatedObjects on the Save/Preview Draft tab of the Add Registry Object screen
     *  Update the RIF-CS API to support RIFCS 1.3 schema
     *  Implement v1.1 of the ANDS DOI service (structured response support in XML/JSON with much more informative error reporting) ([documentation](http://ands.org.au/resource/cite-my-data-tech-doco-v1_1.pdf))
