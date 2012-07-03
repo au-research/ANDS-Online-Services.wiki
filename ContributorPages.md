@@ -6,7 +6,7 @@ Once tagged (see below) pages will be rendered according to a special template, 
 
 The display of the page is generated in `/rda/_xsl/rifcs2ViewInstitution.xsl`. 
 
-Left-hand content is generated largely by the RIFCS content (particularly the description elements which include the new `@type="researchAreas"`, `@type="researchShowcase"` & `@type="eResearchSupport"` (if defined)). 
+Left-hand content is generated largely by the RIFCS content (particularly the description elements which include the new `@type="researchAreas"`, `@type="researchShowcase"` & `@type="researchSupport"` (if defined)). 
 
 The right-hand content is generated dynamically by the `initInstitutionViewPage()` in `/rda/js/script.js` which provides a wrapper for functions in `/rda/.../controllers/view_part.php`. 
 
