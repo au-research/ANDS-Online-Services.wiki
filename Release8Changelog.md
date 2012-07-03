@@ -3,6 +3,8 @@
 *Release Date* : 18 July 2012  
 *Developer(s)* : services@ands.org.au
 
+Guide: **[Upgrading to Release 8](UpgradingToRelease8)**
+
 This is a non-exhaustive (but still near complete) changelog for ANDS Online Services between Release 7 and Release 8. 
 
 
