@@ -52,3 +52,5 @@ Some implementation notes:
 
 * Logic for the scrubbing and creation of unique SLUGs is contained in `generateSlug()` in `/orca/_functions/orca_presentation_functions.php`
 * Logic for the updating and maintenance of SLUGs as a record is updated is executed in `importRegistryObjects()` (`/orca/_functions/orca_import_functions.php`) after the registry elements are included. Note that this logic is complicated by the fact that a URL Slug should be reused if the record key and title has not changed and that the previous url_slug is no longer available once the record has been deleted & reinserted. 
+* The dispatcher actually maps SLUGs from URL to key_hash (not registry object key) (see `view_by_hash()` in `/rda/.../controllers/view.php`)
+
