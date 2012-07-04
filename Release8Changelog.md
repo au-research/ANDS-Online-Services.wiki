@@ -12,15 +12,15 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
 
 * **Changes to Research Data Australia**
     * Implement a custom view for [Contributor Pages](ContributorPages) identified as parties with type='group'
-    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes ([more information](VocabularyBrowser))
+    * Implement a vocabulary browser UI for tree-based traversal of registry objects based on their subject codes ([more information](VocabularySupport))
     * Implement [RSS & ATOM feeds](SubscriptionServices) to allow subscription to search results from RDA 
     * Addition of a license logo for supported license types (displayed under the "Access" block on RDA record view page
     * Implement enhanced facetted search capabilities to the RDA Search Page including:
         * Changing "Research Groups" to "Contributed By" (faceting by group attribute)
-        *   Addition of the "Licence" facet using inferred License "functional categories" ([more information](LicenseTypes))
+        *   Addition of the "Licence" facet using inferred License "functional categories" 
         *   Revised Subjects facet browser to support tree-based browsing of subject facets ([more information](VocabularySupport))
     * Support new SEO-friendly URLs ([more information](SEOFriendlyURLs))
-    * Implement additional "See Also" to query against the Datacite API ([more information](DataciteSeeAlso))
+    * Implement additional "See Also" to query against the Datacite API 
     
 *  **Changes to the ANDS Registry**
     * "Under the hood" enhancements:
