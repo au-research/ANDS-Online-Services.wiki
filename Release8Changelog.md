@@ -33,7 +33,7 @@ This is a non-exhaustive (but still near complete) changelog for ANDS Online Ser
     * Implement new metadata assessment reporting functionality including "levels" assigned to records meeting a minimum set of requirements
     * Implement graphical visualisation of metadata assessment reporting levels using Google Charts
     * Refactor the metadata assessment report view on the Save Draft/Preview tab on Add Registry Objects
-    * Implement a revised [Data Source Quality Report](DataSourceQualityReport) which will include a print-friendly breakdown of all registry objects by status and their quality level report 
+    * Implement a revised Data Source Quality Report which will include a print-friendly breakdown of all registry objects by status and their quality level report and lays foundation for other Data Source reports (scheduled for R8.2)
     * Implement an RSS feed for posting weekly updates to a configured Twitter account
     * Automatic generation of Contributor Pages for appropriately-configured data sources ([more information](ContributorPages))
     
