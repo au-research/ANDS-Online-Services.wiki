@@ -37,9 +37,24 @@ The cache structure will be created as follows:
 Every time a record is imported, a new file is created in the appropriate directory and the `current` symlink is updated to point to the latest version. As this flat file structure relies on the file system, all files take up space equivalent to the block size of your storage medium (on the ANDS systems, this is 4KB per file) -- this can create quite large cache stores for large registries (on the ANDS production system the cache is over 800MB in size).  
 
 ## The ExtRif: namespace 
-The data files contain RIFCS as well as additional information that is regularly used throughout the ANDS System (such as display titles, the key hashes, the registry object status and data source). These objects are stored in the cached file using a different XML namespace (extRif:).
+The data files contain RIFCS as well as additional information that is regularly used throughout the ANDS System that isn't present in RIFCS schema elements (such as formatted display titles, the key hashes, the search weighting of the record and the registry object status and data source). These objects are stored in the cached file using a different XML namespace (extRif:).
 
-This namespace and schema is not controlled by a definition, but [this schema diagram]() gives an indication 
+This namespace and schema is not controlled by a definition, but [this schema diagram](http://services.ands.org.au/documentation/img/extrif_schema.pdf) gives an indication of the fields currently used by ANDS. 
 
+You may want to extend this in your own application if you wish to only execute complex business logic during the first time the record is ingested and simply display it in the presentation layer. The extRif namespace also provides a method for mapping variables from the registry across to the indexer (provided you adjust the SOLR `schema.xml` and `/orca/_xsl/rif2solr.xsl` accordingly). 
 
 ## Algorithmic process
+
+**When a record is ingested**
+* The record is first imported into the registry database (as normal)
+* Quality checks are run against the record
+* Quality checks are run against all other records in the data source (a new record could potentially improve the quality level of records which relate to that registry object key)
+* All records in that data source are "cached" using the GENERATE_CACHE task which calls `/orca/_functions/orca_export_functions.php`'s `getRegistryObjectXMLFromDB()` and then parses the output as extRif (param `$forSOLR = true`)
+* The cache for that data source is updated using the writeCache functions
+* A task is added to reindex the datasource next time SOLR is ready to reindex
+
+**When a record is requested**
+* getRegistryObject() will first check if the cache is enabled and that the record is cached:
+    * If so, it will retrieve the XML from the cache and display it (stripping the extRif: fields if `$forSOLR = false`)
+    * If not, it will retrieve the RIFCS from the database and write it to the cache before displaying it
+
