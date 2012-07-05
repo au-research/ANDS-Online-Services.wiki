@@ -65,9 +65,22 @@ We suggest that you periodically restart the worker tasks due to poor memory man
 
 
 ## Adding tasks
-
+[[http://services.ands.org.au/documentation/img/background_task_manager.png|frame|alt=Background Task Manager|float|align=right|width=375px]]
 **Manually**
-Tasks can be added manually by using the Background Task Manager (available in the Administration menu to COSI Administrators). 
+
+Tasks can be added manually by using the Background Task Manager (available in the Administration menu to COSI Administrators). The Add New Task button will list any methods which are defined in `/orca/maintenance/_tasks/*.php` but excludes any tasks files beginning with an underscore (note: files that begin with an underscore should be considered "disabled").
+
+
+**Programatically**
+
+`addNewTask()` is defined in `/orca/_functions/orca_data_functions.php`
+```
+Format: addNewTask($method, $log_msg, $registry_object_keys, $data_source_key, $prerequisite_task_id, $scheduled_for)
+Example: addNewTask('GENERATE_CACHE', '', '', 'test.data.source.org.au', null, '1 hour');
+         //(this will schedule a task to regenerate the cache for this data source in 1 hour)
+```
+
+Recurring tasks can be created by including an `addNewTask()` call at the end of the task function (effectively re-queuing the task to run again after a defined period).
 
 
 # Support / Queries
