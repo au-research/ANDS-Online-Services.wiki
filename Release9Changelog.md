@@ -5,7 +5,7 @@
 
 **Release 8.1 Changes**
 
-* Enhanced Taskmanager-powered Harvester to reduce dependency on Tomcat application 
+* Enhanced PHP-powered Harvester to eliminate dependency on Tomcat application 
 * Improve support for GeoNetworks-style data sources
 * Data Source Reports (amalgamating Google Analytics statistics on a per-data source basis)
 
