@@ -51,6 +51,7 @@ Example:
 Next, install the server software:
 
     yum install postgresql91 postgresql91-server
+    mv /etc/init.d/postgresql-9.1 /etc/init.d/postgresql   # rename this to avoid future pain
 
 This will install PostgreSQL server. The default location of the `data` directory (which also contains the server configuration files) is `/var/lib/pgsql/9.1/data` 
 
@@ -83,5 +84,17 @@ Example:
 
     rpm -Uvh http://repo.webtatic.com/yum/centos/6/latest.rpm
     yum install gearmand php-pecl-gearman --enablerepo=webtatic
+
+### Make these services start on server boot
+Add `httpd`, `postgresql`, `tomcat6`, `gearmand` to chkconfig to start them as services when the server reboots.
+
+Example:
+
+    chkconfig httpd on
+    chkconfig postgresql on
+    chkconfig tomcat6 on
+    chkconfig gearmand on
+
+- - - 
 
 
