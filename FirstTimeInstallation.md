@@ -73,4 +73,15 @@ Example:
     tar xfz apache-solr-3.6.0.tgz
     mv apache-solr-3.6.0 solr36
 
+SOLR 3.6 is now installed in `/usr/local/solr36/`
+
+### Gearman (background task daemon)
+* Follow the instructions contained `http://www.webtatic.com/` here to install the `webtatic` repository. It is disabled by default, which is just as well as it often contains bleeding-edge software. 
+* Install `gearmand` and `php-pecl-gearman` using the repository
+
+Example:
+
+    rpm -Uvh http://repo.webtatic.com/yum/centos/6/latest.rpm
+    yum install gearmand php-pecl-gearman --enablerepo=webtatic
+
 
