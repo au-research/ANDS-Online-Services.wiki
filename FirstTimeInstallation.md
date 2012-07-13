@@ -170,3 +170,5 @@ Open `/var/lib/pgsql/9.1/data/pg_hba.conf` and add the line:
     host    all             all            127.0.0.1/32            trust
 
 Now restart postgresql by `service postgresql restart`
+
+### TODO: Editing global config!
