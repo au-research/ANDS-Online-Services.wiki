@@ -28,7 +28,7 @@ Thats step 1 complete!
 
 - - -
 
-## Installing additional software dependencies
+## 2. Installing additional software dependencies
 
 ### Apache Web Server (httpd)
 
@@ -54,10 +54,23 @@ Next, install the server software:
 
 This will install PostgreSQL server. The default location of the `data` directory (which also contains the server configuration files) is `/var/lib/pgsql/9.1/data` 
 
-### Apache Tomcat 6 (application server)
+### Tomcat 6 (java application server)
 
     yum install java
     yum install tomcat6
     yum install ant ant-contrib   # used to build the ANDS web applications
 
-This will install `tomcat6` with configuration files in `/etc/tomcat6/` and web apps deployed from `/var/
+This will install `tomcat6` with configuration files in `/etc/tomcat6/` and web apps deployed from `/var/lib/tomcat6/`
+
+### SOLR Indexer 
+
+Visit `http://lucene.apache.org/solr/mirrors-solr-latest-redir.html` to get the latest SOLR distribution (currently tested against SOLR 3.6, experimental testing against SOLR 4 has begun). Extract this into `/usr/local/solr36`
+
+Example:
+
+    cd /usr/local/
+    wget http://apache.mirror.uber.com.au/lucene/solr/3.6.0/apache-solr-3.6.0.tgz
+    tar xfz apache-solr-3.6.0.tgz
+    mv apache-solr-3.6.0 solr36
+
+
