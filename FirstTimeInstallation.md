@@ -107,19 +107,17 @@ Firewall should allow public access to the following ports `80, 8080`
 
 Example (*note:* test these rules thoroughly in your own environment before applying them)
 
-    iptables -F ANDS
-    iptables -N ANDS
-    iptables -A ANDS -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
-    iptables -A ANDS -m state --state NEW -m tcp -p tcp --dport 8080 -j ACCEPT
     iptables -F INPUT
     iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
     iptables -A INPUT -p icmp -j ACCEPT
     iptables -A INPUT -i lo -j ACCEPT
-    iptables -A INPUT -m state --state NEW -m tcp -p tcp --dport 22 -j ACCEPT
-    iptables -A INPUT -j ANDS
+    iptables -I INPUT 3 -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
+    iptables -I INPUT 3 -m state --state NEW -m tcp -p tcp --dport 8080 -j ACCEPT
+    iptables -I INPUT 3 -m state --state NEW -m tcp -p tcp --dport 22 -j ACCEPT
     iptables -A INPUT -j REJECT --reject-with icmp-host-prohibited
     iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
-    
+    service iptables save
+
 
 *Note (Nectar Users):* Nectar also has a VM-level firewall that is configured when you launch the virtual machine. You should ensure that the applicable ports are accessible at this level too. This is configured on the Nectar Dashboard. 
 
