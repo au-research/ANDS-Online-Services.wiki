@@ -50,7 +50,7 @@ Example:
 
 Next, install the server software:
 
-    yum install postgresql91 postgresql91-server
+    yum install postgresql91 postgresql91-server postgresql91-contrib
     mv /etc/init.d/postgresql-9.1 /etc/init.d/postgresql   # rename this to avoid future pain
 
 This will install PostgreSQL server. The default location of the `data` directory (which also contains the server configuration files) is `/var/lib/pgsql/9.1/data` 
@@ -97,4 +97,39 @@ Example:
 
 - - - 
 
+## 3. Configuring the ANDS Services
+
+### Configuring your firewall (iptables)
+
+Firewall should allow public access to the following ports `80, 8080`
+
+Example (*note:* test these rules thoroughly in your own environment before applying them)
+
+    iptables -F ANDS
+    iptables -N ANDS
+    iptables -A ANDS -m state --state NEW -m tcp -p tcp --dport 80 -j ACCEPT
+    iptables -A ANDS -m state --state NEW -m tcp -p tcp --dport 8080 -j ACCEPT
+    iptables -F INPUT
+    iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+    iptables -A INPUT -p icmp -j ACCEPT
+    iptables -A INPUT -i lo -j ACCEPT
+    iptables -A INPUT -m state --state NEW -m tcp -p tcp --dport 22 -j ACCEPT
+    iptables -A INPUT -j ANDS
+    iptables -A INPUT -j REJECT --reject-with icmp-host-prohibited
+    iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
+    
+
+*Note (Nectar Users):* Nectar also has a VM-level firewall that is configured when you launch the virtual machine. You should ensure that the applicable ports are accessible at this level too. This is configured on the Nectar Dashboard. 
+
+### Get the latest version of the ANDS Online Services:
+Visit the [Git repository](https://github.com/au-research/ANDS-Online-Services/tags) to get a version of ANDS Online Services. ANDS policy is that stable releases will be tagged, the `master` branch will reflect the latest production release and `develop` will include all current development code (usually unstable). 
+
+Example:
+
+    # this will create a directory named au-research-ANDS...
+    wget https://github.com/au-research/ANDS-Online-Services/tarball/release7 
+    tar xfz release7
+
+    # and this will copy the code into the web directory root
+    cp -r au-research-ANDS-Online-Services-849612a/registry/src/ /var/www/html/
 
