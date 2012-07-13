@@ -62,6 +62,9 @@ This will install PostgreSQL server. The default location of the `data` director
     yum install java
     yum install tomcat6
     yum install ant ant-contrib   # used to build the ANDS web applications
+    wget http://jdbc.postgresql.org/download/postgresql-9.1-902.jdbc4.jar
+    mv postgresql-9.1-902.jdbc4.jar /usr/share/tomcat6/lib/
+
 
 This will install `tomcat6` with configuration files in `/etc/tomcat6/` and web apps deployed from `/var/lib/tomcat6/`
 
@@ -171,4 +174,7 @@ Open `/var/lib/pgsql/9.1/data/pg_hba.conf` and add the line:
 
 Now restart postgresql by `service postgresql restart`
 
+
+
 ### TODO: Editing global config!
+* Database host=127.0.0.1
