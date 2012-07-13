@@ -131,5 +131,42 @@ Example:
     tar xfz release7
 
     # and this will copy the code into the web directory root
-    cp -r au-research-ANDS-Online-Services-849612a/registry/src/ /var/www/html/
+    cp -r au-research-ANDS-Online-Services-849612a/registry/src/* /var/www/html/
 
+### Setting up the database
+
+Firstly, initialise the database with a UTF character set: 
+    
+    service postgresql initdb en_AU.UTF-8
+    service postgresql start
+
+Change to the postgres user and import the databases:
+
+    su postgres -
+    psql
+    
+    # Following commands are executed from the postgres shell:
+    CREATE USER webuser;
+    CREATE USER dba;
+    CREATE DATABASE dbs_cosi ENCODING = 'UTF8' LC_COLLATE = 'en_AU.UTF-8' LC_CTYPE = 'en_AU.UTF-8';
+    ALTER DATABASE dbs_cosi OWNER TO dba;
+    GRANT CONNECT, TEMPORARY ON DATABASE dbs_cosi TO webuser;
+    GRANT ALL ON DATABASE dbs_cosi TO dba;
+
+    CREATE DATABASE dbs_orca ENCODING = 'UTF8' LC_COLLATE = 'en_AU.UTF-8' LC_CTYPE = 'en_AU.UTF-8';
+    ALTER DATABASE dbs_orca OWNER TO dba;
+    GRANT CONNECT, TEMPORARY ON DATABASE dbs_orca TO webuser;
+    GRANT ALL ON DATABASE dbs_orca TO dba;
+    \q 
+    
+    # and now import the database files
+    psql -d dbs_cosi -f /var/www/au-research-ANDS-Online-Services-*/registry/db/cosi_setup.sql
+    psql -d dbs_orca -f /var/www/au-research-ANDS-Online-Services-*/registry/db/orca_setup.sql
+
+Now to finish things off, we need to add the database permissions! Use `exit` to go back to the root user.
+
+Open `/var/lib/pgsql/9.1/data/pg_hba.conf` and add the line:
+
+    host    all             all            127.0.0.1/32            trust
+
+Now restart postgresql by `service postgresql restart`
