@@ -5,6 +5,8 @@ ANDS recommends using the [Nectar Research Cloud](http://rc.nectar.org.au/) as a
 ## 1. Initial System configuration
 From a stock Centos 6 installation, run a `yum update` to ensure that the kernel and system libraries are up-to-date. 
 
+We also recommend disabling SELinux. Whilst it is possible to run the ANDS Online Services under an enforcing SELinux environment, we find this to usually cause more trouble than anything else. Follow [these instructions](http://www.crypt.gen.nz/selinux/disable_selinux.html) to disable SELinux permanently. Then restart your server (`shutdown -r now`).
+
 The ANDS software dependencies are easily resolved by configuring 3rd-party software repositories including EPEL and REMI:
 * Download the latest version of the EPEL RPM from: `http://mirror.optus.net/epel/6/i386/repoview/epel-release.html`
 * Download the latest version of the REMI RPM from: `http://blog.famillecollet.com/pages/Config-en`
