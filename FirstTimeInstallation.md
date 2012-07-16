@@ -183,3 +183,6 @@ Now restart postgresql by `service postgresql restart`
 
 ### TODO: Editing global config!
 * Database host=127.0.0.1
+* Harvester build_wars (tomcat servlet?)
+* Harvester database (add user harvester;)
+* R7: putharvestdata in application_config, other harvester conf in application_environment
