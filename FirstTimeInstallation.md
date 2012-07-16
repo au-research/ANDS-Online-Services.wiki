@@ -20,6 +20,11 @@ Example:
     rpm -Uvh http://mirrors.dotsrc.org/jpackage/6.0/generic/free/RPMS/jpackage-utils-5.0.0-7.jpp6.noarch.rpm
     rpm -Uvh remi-release-6*.rpm epel-release-6*.rpm jpackage-utils*.rpm
 
+You must also ensure that the jpackage repository is setup correctly or your system will install java from openjdk-1.5.0 (which is not compatible with the ANDS stack):
+
+    cd /etc/yum.repos.d/
+    wget http://www.jpackage.org/jpackage50.repo
+
 Now edit the `/etc/yum.repos.d/remi.repo` file and under the [remi] block set `enabled=1`and add the line `exclude=mysql*`
 
 Now would be a good time to do some system housekeeping:
