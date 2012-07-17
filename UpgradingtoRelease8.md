@@ -120,3 +120,24 @@ Example (upgrading from Release 7):
     dbs_orca=# \i registry/db/release7.2_to_r8_incremental/dbs_orca_r7.2_to_r8.sql
     dbs_orca=# \q
 
+
+Thats the setup done. Now just a few final steps to configure your new environment!
+
+# Configuration
+
+## Configuring global_config.php
+
+It is recommended that when upgrading to a major release (i.e. Release 8), the software should be reconfigured from scratch. In releases prior to R7.1, configuration variables were contained throughout various areas of the software making this a necessary step for any users migrating to Release 8 from affected versions. 
+
+The latest version of the global configuration is contained in global_config.sample. Advanced users and users upgrading between minor versions may wish to simply compare their global config for differences using a tool such as `comm`. Alternatively, users can copy the config file and configure it using a text editor. More information at [ANDS-Online-Services/wiki/GlobalConfiguration](https://github.com/au-research/ANDS-Online-Services/wiki/GlobalConfiguration). 
+
+Example:
+
+    cd /var/www/html/
+    cp global_config.sample global_config.php
+    nano global_config.php
+    # ^^^ Make various configuration changes
+    mv orca/rda/sample.htaccess orca/rda/.htaccess
+    nano orca/rda/.htaccess
+    # ^^^ modify the RewriteBase to match your environment
+
