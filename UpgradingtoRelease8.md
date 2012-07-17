@@ -141,3 +141,13 @@ Example:
     nano orca/rda/.htaccess
     # ^^^ modify the RewriteBase to match your environment
 
+## Configuring the Task Workers
+
+Now update the task workers to point to your installation directory:
+
+    nano /var/www/tasks/init.php
+    # ^^^ modify the application base to point to the root of your installation (where global_config is!)
+    # i.e. $APPLICATION_BASE = "/var/www/html/";
+    service andstaskmgr restart  
+
+
