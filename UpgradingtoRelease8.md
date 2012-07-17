@@ -150,4 +150,8 @@ Now update the task workers to point to your installation directory:
     # i.e. $APPLICATION_BASE = "/var/www/html/";
     service andstaskmgr restart  
 
+## Running the maintenance tasks for the first time
 
+Login as a COSI Admin, go to the new "Background Task Manager" (in the Administration menu), click "Trigger worker".
+
+Wait for the background processes to run (can take some time -- up to 2 hours for the entire ANDS registry). 
