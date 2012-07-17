@@ -2,6 +2,7 @@
 Firstly, fetch the release 8 package from the ANDS Online Services [GitHub tags page](https://github.com/au-research/ANDS-Online-Services/tags). Releases are tagged for your convenience and GitHub provides a simple method for you to download these tags as either a ZIP file or Tarball. 
 
 Example:
+
     cd ~   ## execute this from your home directory
     wget https://github.com/au-research/ANDS-Online-Services/tarball/release8
     tar zxf release8
@@ -13,6 +14,7 @@ This will create a new directory call `au-research-ANDS-Online-Services-<some gi
 There have been several minor changes to the Harvester between release7 and release8. This requires the Harvester software component to be rebuilt. Note that the Harvester requires the Tomcat servlet library (by default, this is included in your tomcat installation's lib directory). 
 
 Example:
+
     cd au-research-ANDS-Online-Services-*
     cd harvester
     ant -lib /usr/share/tomcat6/lib/ build_wars 
@@ -27,11 +29,48 @@ Thats it!
 Grab the latest SOLR Index schema from [ANDS-Online-Services/wiki/SOLRSchemaLatest](https://github.com/au-research/ANDS-Online-Services/wiki/SOLRSchemaLatest) and overwrite your current SOLR schema. 
 
 Example: 
+
     cd /usr/local/solr36/solr/solr/conf/
     mv schema.xml schema.xml.bck
     wget https://raw.github.com/au-research/ANDS-Online-Services/25edde3ea02ee84003d89275cea044aef68150da/registry/lib/solr_schema/schema.xml
     service tomcat6 restart
 
 
-## Add the Gearman Background Daemon 
+## Add the Gearman Background Daemon and Task Worker(s)
+
+ANDS Online Services now requires a background task daemon to run regular registry maintenance tasks and execute large tasks in the background soas not to disrupt the user. More information and instructions on installation are available at [ANDS-Online-Services/wiki/BackgroundTasks](https://github.com/au-research/ANDS-Online-Services/wiki/BackgroundTasks). 
+
+Setting up Gearman Daemon:
+
+    yum install gearmand 
+    service gearmand start
+    chkconfig --level 5 gearmand on 
+    yum install php-pecl-gearman
+    service httpd restart
+
+Now create the ANDS task workers directory (and allow the apache user to access it):
+
+    cd ~/au-research-ANDS-Online-Services-*/
+    mkdir /var/www/tasks
+    cp -r taskmgr/* /var/www/tasks
+    chown -R apache.apache /var/www/tasks
+
+Add the regular trigger service (Gearman doesn't support future-dated tasks, so this emulates it):
+
+    crontab -u apache -e 
+    # Add the following line:
+    */5 * * * * php -f /var/www/tasks/bin/trigger_cron.php 
+
+Note that this cron will fail a few times until we properly configure the release (see below). 
+
+Finally, (optionally) install the ANDS Task Manager service (which allows you to manage the task workers using `service` commands):
+
+    cp taskmgr/bin/andstaskmgr /etc/init.d/
+
+    # Edit the /etc/init.d/andstaskmgr file and modify the line to point to where your tasks are installed
+    PROG_PATH="/var/www/tasks"
+    
+    chkconfig --add andstaskmgr
+    chkconfig andstaskmgr on
+    service andstaskmgr start
     
