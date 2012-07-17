@@ -10,7 +10,7 @@ The purpose of this list should be to assist developers in forecasting the upcom
 
 **Release 8.1 Changes**
 
-* Enhanced PHP-powered Harvester to eliminate dependency on Tomcat application 
+* Enhanced Harvester workflow to assist with performance issues 
 * Improve support for GeoNetworks-style data sources
 * Data Source Reports (amalgamating Google Analytics statistics on a per-data source basis)
 
