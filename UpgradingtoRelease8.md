@@ -74,3 +74,29 @@ Finally, (optionally) install the ANDS Task Manager service (which allows you to
     chkconfig andstaskmgr on
     service andstaskmgr start
     
+
+## Update the Website Files
+As part of the new [SEO-friendly URLs](https://github.com/au-research/ANDS-Online-Services/wiki/SeoFriendlyURLs) the software is no longer required to be in a subdirectory (such as `/home/`) in order to be uniquely distinguished on the system. 
+
+Copy the `registry/src/` folder to the appropriate area of your web server's root. Then copy the required libraries to their appropriate locations. Example:
+
+    # Copy the bulk of the web files
+    cp -R registry/src/* /var/www/html/
+
+    # Copy the required libraries
+    cp -R registry/lib/ckeditor/ /var/www/html/
+    cp -R registry/lib/htmlpurifier/ /var/www/html/orca/
+    # And fix the permissions of the HTMLPurifier cache
+    chmod -R 0777 /var/www/html/orca/htmlpurifier/library/HTMLPurifier/DefinitionCache/
+
+We will come back to configuring these files shortly. 
+
+## Setup the ORCA cache space
+
+The [XML Storage layer](https://github.com/au-research/ANDS-Online-Services/wiki/XMLStorageLayer) now provides a flat-file cache for records in their native format (usually RIFCS/XML). 
+
+Simply create a directory which is writeable by the `apache` user. This can be outside the web root. Example:
+
+    mkdir /var/www/orca_cache
+    chown apache.apache /var/www/orca_cache
+
