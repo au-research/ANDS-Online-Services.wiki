@@ -100,3 +100,23 @@ Simply create a directory which is writeable by the `apache` user. This can be o
     mkdir /var/www/orca_cache
     chown apache.apache /var/www/orca_cache
 
+## Update the Database schema
+
+ANDS provides incremental database upgrade scripts between minor versions. You must run each of these successively in order to progress the database to release 8. These scripts are located in the `registry/db/` folder. 
+
+For example, if your current version is Release7.1, you should run the `release7.1_to_7.2_incremental/` scripts, followed by `release7.2_to_r8_incremental/`. If there is no directory for the release version, this means that no database changes are necessary (similarly, if there is only a "ORCA" upgrade script, but no "COSI" script, no changes are necessary for your COSI database). 
+
+Example (upgrading from Release 7):
+
+    sudo su -c psql postgres
+
+    postgres=# \c dbs_cosi 
+    dbs_cosi=# \i registry/db/release7_to_7.1_incremental/dbs_cosi_r7_to_r7.1.sql
+    dbs_cosi=# \i registry/db/release7.2_to_r8_incremental/dbs_cosi_r7.2_to_r8.sql
+
+    postgres=# \c dbs_orca
+    dbs_orca=# \i registry/db/release7_to_7.1_incremental/dbs_orca_r7_to_r7.1.sql
+    dbs_orca=# \i registry/db/release7.1_to_7.2_incremental/dbs_orca_r7.1_to_r7.2.sql
+    dbs_orca=# \i registry/db/release7.2_to_r8_incremental/dbs_orca_r7.2_to_r8.sql
+    dbs_orca=# \q
+
