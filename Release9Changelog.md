@@ -1,8 +1,8 @@
-## Release 9 Planned Changes ##
+## Planned Changes ##
 
-`NOTE: This is an evolving list and is subject to change. ANDS will post public announcements when the scope of each release is confirmed. 
-
-The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only.`
+    NOTE: This is an evolving list and is subject to change. ANDS will post public announcements when the scope of each release is confirmed. 
+    
+    The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only.
 
 *Release Date* : TBD 
 
@@ -12,7 +12,7 @@ The purpose of this list should be to assist developers in forecasting the upcom
 
 * Enhanced Harvester workflow to assist with performance issues 
 * Improve support for GeoNetworks-style data sources
-* Data Source Reports (amalgamating Google Analytics statistics on a per-data source basis)
+* Data Source Reports data capture (warehousing server, software and Google Analytics statistics on a per-datasource/per-group basis)
 
 - - - 
 
