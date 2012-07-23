@@ -12,6 +12,7 @@ _The purpose of this list should be to assist developers in forecasting the upco
 
 * Enhanced Harvester workflow to assist with performance issues 
 * Improve support for GeoNetworks-style data sources
+* A few minor enhancements / bug fixes (from the ANDS JIRA Change Control process)
 * Data Source Reports data capture (warehousing server, software and Google Analytics statistics on a per-datasource/per-group basis)
 
 - - - 
