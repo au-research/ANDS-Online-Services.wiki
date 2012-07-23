@@ -1,8 +1,8 @@
 ## Planned Changes ##
 
-    NOTE: This is an evolving list and is subject to change. ANDS will post public announcements when the scope of each release is confirmed. 
+_NOTE: This is an evolving list and is subject to change. ANDS will post public announcements when the scope of each release is confirmed. _
     
-    The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only.
+_The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only._
 
 *Release Date* : TBD 
 
