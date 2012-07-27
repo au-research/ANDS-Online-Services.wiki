@@ -17,7 +17,7 @@ The new ANDS Registry (replacing "ORCA") will be powered by the CodeIgniter fram
 
 - - - 
 
-The **application** directory continues to contain most of the scaffolding, including the template views, libraries and helpers. This should be considered the "core" functionality and most users should extend the registry by adding their own modules and widgets. 
+The **engine** directory continues to contain most of the scaffolding, including the template views, libraries and helpers. This should be considered the "core" functionality and most users should extend the registry by adding their own modules and widgets. 
 
 - - -
 
