@@ -17,6 +17,10 @@ The new ANDS Registry (replacing "ORCA") will be powered by the CodeIgniter fram
 
 - - - 
 
+The **application** directory continues to contain most of the scaffolding, including the template views, libraries and helpers. This should be considered the "core" functionality and most users should extend the registry by adding their own modules and widgets. 
+
+- - -
+
 **Modules** are fully-fledged Model-View-Controller structures. Unlike in vanilla CodeIgniter, Modules can invoke other modules' methods to run. 
 
     <?php echo modules::run('test/test/index', $param1, $param...); ?>
@@ -54,3 +58,5 @@ Widgets are defined in `/application/widgets/<widgetname>.php` as a PHP class. E
 
 
 The `$this->render()` function is equivalent to `$this->view->load()` and all variables in the second parameter are extracted into the view's scope. 
+
+All the usual CodeIgniter resources are available to widgets in `$this->`.
