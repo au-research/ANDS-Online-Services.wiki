@@ -1,5 +1,13 @@
 ## SOLR Schema ##
 
+Schema changes (Release 8.1):
+  *  TODO: 
+
+### Previous Versions ###
+
+  *  [Release 8](wiki/SOLRSchemaRelease8)
+  *  [Release 7](wiki/SOLRSchemaRelease7)
+
 ### Latest Version: Release 8.1 ###
 
 ```
