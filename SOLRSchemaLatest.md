@@ -5,8 +5,8 @@ Schema changes (Release 8.1):
 
 ### Previous Versions ###
 
-  *  [Release 8](wiki/SOLRSchemaRelease8)
-  *  [Release 7](wiki/SOLRSchemaRelease7)
+  *  [Release 8](SOLRSchemaRelease8)
+  *  [Release 7](SOLRSchemaRelease7)
 
 ### Latest Version: Release 8.1 ###
 
