@@ -3,7 +3,7 @@ ANDS Online Services Documentation
 
 ## Changelogs / Technical Release Notes ##
 
-* [Release 8 Changelog](wiki/Release8Changelog) / [Upgrading to Release 8](wiki/UpgradingToRelease8)
+* [Release 8 Changelog](wiki/Release8Changelog) (updated with R8.1) / [Upgrading to Release 8](wiki/UpgradingToRelease8)
 * [Whats coming in Release 9?](wiki/Release9Changelog)
 
 
