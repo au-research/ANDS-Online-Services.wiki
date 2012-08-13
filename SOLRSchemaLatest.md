@@ -10,7 +10,7 @@ Schema changes (Release 8.1):
 
 ### Latest Version: Release 8.1 ###
 
-    * [Direct Download](https://raw.github.com/au-research/ANDS-Online-Services/778943660cb12a4be75cc8030b215d35b087e829/registry/lib/solr_schema/schema.xml)
+  * [Direct Download](https://raw.github.com/au-research/ANDS-Online-Services/778943660cb12a4be75cc8030b215d35b087e829/registry/lib/solr_schema/schema.xml)
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
