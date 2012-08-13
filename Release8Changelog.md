@@ -1,5 +1,6 @@
 ## Release 8 Changelog ##
 
+*Latest Version* : Release 8.1
 *Release Date* : 18 July 2012  
 *Developer(s)* : services@ands.org.au
 
@@ -7,7 +8,34 @@ Guide: **[Upgrading to Release 8](UpgradingToRelease8)**
 
 This is a non-exhaustive (but still near complete) changelog for ANDS Online Services between Release 7 and Release 8. 
 
+**Release 8.1 Changes**
 
+* **Changes to Research Data Australia**
+    * Temporal coverage (@type=text) is now contained in the extRif fragment and will now be shown even if there is no map displayed (for other coverage types). 
+    * Reverse relationships (and their human-friendly mappings) are now contained in a single mapping and generated when the record is cached. 
+    * Temporal coverage dates will now include months and days in the RDA display (previously only the year would display).
+    * Multiple relations in the connections box for the same record will now display.
+    * Maps will center and display correctly for records which have spatial coverage points (previously only centered for polygon/region coverage). 
+    * Logos will now display properly in Connections box.
+
+* **Changes to the ANDS Harvester**
+    * Advanced Harvest Modes will dictate the behaviour of the ANDS Harvester ([read more](AdvancedHarvestModes).
+    * Harvester will ignore multiple copies of the same record (identical keys) when they are received in the same harvest. The first will be harvested and consequent copies ignored.
+
+* **Changes to ANDS Registry**
+    * Delete All functionality removed for non-ORCA_ADMIN users.
+    * Added an address field in the data source edit screen to support geospatial visualisation of records by data source. 
+    * Additional validation on dates entered into the date field of the data source edit screens.
+    * Some minor workflow-related bugs when pushing a record through the QA process.
+
+* **Changes to Cite My Data**
+    * DOI application now supports parallel minting of test and production prefixes
+    * doi/1.1/xml.json/... service now returns XML wrapped in JSON
+
+
+- - -
+
+  
 **Release 8 Changes**
 
 * **Changes to Research Data Australia**
