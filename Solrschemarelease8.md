@@ -2,7 +2,7 @@
 
 **N.B. This is no longer the latest version of the SOLR Schema.** 
 
-See [SOLRSchemaLatest](wiki/SOLRSchemaLatest) instead.
+See [SOLRSchemaLatest](SOLRSchemaLatest) instead.
 
 
 ### Release 8 ###
