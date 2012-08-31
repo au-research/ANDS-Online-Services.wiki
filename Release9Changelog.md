@@ -26,4 +26,4 @@ _The purpose of this list should be to assist developers in forecasting the upco
 
 **Release 10.0 Changes** *(early 2013)*
 
-* Implement the ANDS Registry software using a modern design framework and with renewed focus on reuse, performance and supporting various DB backends/multiple schema.
+* Extensive refactoring of the ANDS Registry software using a modern design framework and with renewed focus on reuse, performance and supporting various DB backends/multiple schema.
