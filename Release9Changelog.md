@@ -5,13 +5,13 @@
 _The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only._
 
 
-**Release 8.2 Changes** *(late 2012)*
+**Release 8.2 Changes** *(coming soon)*
 
 * Data Source Reports data capture (warehousing internal and Google Analytics statistics on a per-datasource/per-group basis)
 
 - - - 
 
-**Release 9.0 Changes** *(early 2013)*
+**Release 9.0 Changes** *(late 2012)*
 
 * Topic Pages - A management system for the creation of topic pages
 * Keyword tagging of records in Research Data Australia
@@ -24,6 +24,6 @@ _The purpose of this list should be to assist developers in forecasting the upco
 
 - - -
 
-**Release 10.0 Changes**
+**Release 10.0 Changes** *(early 2013)*
 
 * Implement the ANDS Registry software using a modern design framework and with renewed focus on reuse, performance and supporting various DB backends/multiple schema.
