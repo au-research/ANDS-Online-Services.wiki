@@ -13,7 +13,17 @@ _The purpose of this list should be to assist developers in forecasting the upco
 
 **Release 9.0 Changes**
 
-* Refactor the ORCA software into the CodeIgniter framework, rewriting most elements of the registry with a focus on supporting various DB backends, multiple schema and improved performance.
-* Topic Pages - A full content management system for the creation of topic pages
+* Topic Pages - A management system for the creation of topic pages
 * Keyword tagging of records in Research Data Australia
+* Additional See Also functionality (ABS)
+* Improved spatial data capabilities
+* Gazetteer Integration
+* Graphics Design work on RDA
+* SKOS vocabulary submission and validation service
 * *more to be determined*
+
+- - -
+
+**Release 10.0 Changes**
+
+* Refactor the ORCA software into the CodeIgniter framework, rewriting most elements of the registry with a focus on supporting various DB backends, multiple schema and improved performance.
