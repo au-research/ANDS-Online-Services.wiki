@@ -5,13 +5,13 @@
 _The purpose of this list should be to assist developers in forecasting the upcoming effects of software changes should be considered indicative only._
 
 
-**Release 8.2 Changes**
+**Release 8.2 Changes** *(late 2012)*
 
 * Data Source Reports data capture (warehousing internal and Google Analytics statistics on a per-datasource/per-group basis)
 
 - - - 
 
-**Release 9.0 Changes**
+**Release 9.0 Changes** *(early 2013)*
 
 * Topic Pages - A management system for the creation of topic pages
 * Keyword tagging of records in Research Data Australia
