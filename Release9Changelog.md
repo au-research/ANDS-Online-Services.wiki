@@ -7,7 +7,7 @@ _The purpose of this list should be to assist developers in forecasting the upco
 
 **Release 8.2 Changes**
 
-* Data Source Reports data capture (warehousing server, software and Google Analytics statistics on a per-datasource/per-group basis)
+* Data Source Reports data capture (warehousing internal and Google Analytics statistics on a per-datasource/per-group basis)
 
 - - - 
 
