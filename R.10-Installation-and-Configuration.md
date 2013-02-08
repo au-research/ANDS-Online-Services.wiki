@@ -64,14 +64,16 @@ Then
      cp /var/www/html/ANDS-Online-Services/arms/misc/solrschema_r10.xml  /usr/local/solr41/example/solr/collection1/conf/schema.xml
 
 SOLR 4.1 is now installed in `/usr/local/solr41/`
-It's time to start tomcat6:
-    
-    service tomcat6 start
-
 Note that give tomcat access to write in the Solr directory:
 
    chown -R tomcat /usr/local/solr41/example/solr/  
 
+It's time to start tomcat6:
+    
+    service tomcat6 start
+
+Now, you can check the web server to see that Solr is working: [http://your_ip_address:8080/solr](http://your_ip_address:8080/solr)
+    
 ### 5. Gearman (background task daemon)
 ### 6. Install Git client
      yum install git-core
