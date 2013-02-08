@@ -78,7 +78,7 @@ Then
 SOLR 4.1 is now installed in `/usr/local/solr41/`
 Note that give tomcat access to write in the Solr directory:
 
-   chown -R tomcat /usr/local/solr41/example/solr/  
+    chown -R tomcat /usr/local/solr41/example/solr/  
 
 It's time to start tomcat6:
     
