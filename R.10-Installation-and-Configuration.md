@@ -9,7 +9,7 @@ Run following commands with root access:
 Make sure that SELinux is disabled:
     grep ^SELINUX= /etc/selinux/config` 
 otherwise edit the config file and disable it:
-    vi /etc/selinux/config
+    nano -c /etc/selinux/config
 set `SELINUX=disabled` and restart the machine `shutdown -r now
 
 ### 3. Install EPEL/REMI RPM
@@ -111,7 +111,7 @@ Now import the DB files:
 
 Now Open file `pg_hba.conf` file and edit the lines as below:
      
-     #vi /var/lib/pgsql/9.1/data/pg_hba.conf
+     nano -c /var/lib/pgsql/9.1/data/pg_hba.conf
 
      host    all             all             127.0.0.1/32            trust
      host    all             all             ::1/128                 trust
@@ -124,7 +124,7 @@ Then restart the PostgreSQL:
 
     cd /var/www/html/cosi/
 
-Now edit `vi global_config.php` and change lines according below:
+Now edit `nano -c global_config.php` and change lines according below:
 
     /*======================================
             - Modify This File
@@ -192,9 +192,28 @@ Now you should be able to log in COSI page [http://your_ip_address/cosi/login.ph
      mysql -e "grant SELECT,INSERT,DELETE,UPDATE,CREATE ON dbs_registry.* TO  'webuser'@'localhost';"
      mysql -e "grant SELECT,INSERT,DELETE,UPDATE,CREATE ON dbs_vocabs.* TO  'webuser'@'localhost';"
 
-### 6. Configure ORCA global_config
+### 6. Configure ORCA 
+
+    nano -c /etc/httpd/conf/httpd.conf
+
+Change Line 338 as below:
+
+        AllowOverride All
+
+Then,
 
     cd /var/www/html/orca/
+    nano global_config.php
 
-    
+Change the line number 54 as below:
 
+    $eDBCONF['cosi']['hostname'] = 'localhost';
+
+Then
+
+    cp htaccess.sample .htaccess
+    nano -c .htaccess
+
+Change the line 4 as below 
+
+    RewriteBase /orca/
