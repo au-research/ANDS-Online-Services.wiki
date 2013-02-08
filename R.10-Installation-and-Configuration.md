@@ -3,22 +3,30 @@ This page describes the steps of installation and configuration of ANDS Online S
 
 ### 1. Update YUM repositories 
 Run following commands with root access:
+
     yum update
 
 ### 2. Disable SELINUX
 Make sure that SELinux is disabled:
+
     grep ^SELINUX= /etc/selinux/config` 
+
 otherwise edit the config file and disable it:
+
     nano -c /etc/selinux/config
+
 set `SELINUX=disabled` and restart the machine `shutdown -r now
 
 ### 3. Install EPEL/REMI RPM
+
     rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
     rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
     yum update
+
 Now edit the `/etc/yum.repos.d/remi.repo` file and under the `[remi]` block set `enabled=1`.
 
 ### 4. Install JPackages
+
      yum install perl
      rpm -Uvh http://mirrors.dotsrc.org/jpackage/6.0/generic/free/RPMS/jpackage-utils-5.0.0-7.jpp6.noarch.rpm
      wget -P  /etc/yum.repos.d/ http://www.jpackage.org/jpackage50.repo
