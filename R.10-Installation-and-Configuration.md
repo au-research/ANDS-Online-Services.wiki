@@ -45,7 +45,32 @@ Please note that PHP5.4 and above is not compatible with ANDS Online Services R.
     wget http://apache.mirror.uber.com.au/lucene/solr/4.1.0/solr-4.1.0.tgz
     tar  xzf ./solr-4.1.0.tgz
     mv solr-4.1.0 solr41
-SOLR 4.1 is now installed in `/usr/local/solr41/
+
+Create solr.xml file in tomcat as below:
+
+    nano /usr/share/tomcat6/conf/Catalina/localhost/solr.xml
+
+Copy the content from here:
+
+    <?xml version="1.0" encoding="utf-8"?>
+     <Context docBase="/usr/local/solr41/dist/solr-4.1.0.war" debug="0"
+       crossContext="true">
+     <Environment name="solr/home" type="java.lang.String"
+     value="/usr/local/solr41/example/solr/" override="true"/>
+     </Context>
+
+Then
+
+     cp /var/www/html/ANDS-Online-Services/arms/misc/solrschema_r10.xml  /usr/local/solr41/example/solr/collection1/conf/schema.xml
+
+SOLR 4.1 is now installed in `/usr/local/solr41/`
+It's time to start tomcat6:
+    
+    service tomcat6 start
+
+Note that give tomcat access to write in the Solr directory:
+
+   chown -R tomcat /usr/local/solr41/example/solr/  
 
 ### 5. Gearman (background task daemon)
 ### 6. Install Git client
@@ -205,8 +230,11 @@ Then,
     cd /var/www/html/orca/
     nano global_config.php
 
-Change the line number 54 as below:
+Change the line number 3,4,54 as below:
 
+    $ENV['solr_url'] = "http://localhost:8080/solr1/";
+    $ENV['harvester_base_url'] = "http://localhost:8080/harvester/";
+    
     $eDBCONF['cosi']['hostname'] = 'localhost';
 
 Then
