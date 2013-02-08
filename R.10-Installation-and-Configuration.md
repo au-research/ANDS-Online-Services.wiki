@@ -35,20 +35,24 @@ Now edit the `/etc/yum.repos.d/remi.repo` file and under the `[remi]` block set 
 # 2. Installing additional software dependencies
 ### 1. Apache Web Server (httpd), PHP and modules
 Please note that PHP5.4 and above is not compatible with ANDS Online Services R.10.
+
     yum install  httpd php-5.3.3-14\* php-pgsql-5.3.3-14\* php-mbstring-5.3.3-14\* php-xml-5.3.3-14\* php-devel-5.3.3-14\* php-pdo-5.3.3-14\* php-mysql-5.3.3-14\*
 
 ### 2. Install PostgreSQL/MYSql
+
     rpm -Uvh http://yum.postgresql.org/9.1/redhat/rhel-6-i386/pgdg-centos91-9.1-4.noarch.rpm
     yum install postgresql91 postgresql91-server postgresql91-contrib
     mv /etc/init.d/postgresql-9.1 /etc/init.d/postgresql   # rename this to avoid future pain
     yum install mysql mysql-server mysql-devel 
 
 ### 3. Install Java/Tomcat6
+
     rpm -Uvh http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
     yum install  tomcat6 java-1.7.0-openjdk ant ant-contrib
     wget -P /usr/share/tomcat6/lib/  http://jdbc.postgresql.org/download/postgresql-9.1-902.jdbc4.jar
 
 ### 4. Install SOLR
+
     cd /usr/local/
     wget http://apache.mirror.uber.com.au/lucene/solr/4.1.0/solr-4.1.0.tgz
     tar  xzf ./solr-4.1.0.tgz
@@ -84,16 +88,20 @@ Now, you can check the web server to see that Solr is working: [http://your_ip_a
     
 ### 5. Gearman (background task daemon)
 ### 6. Install Git client
+
      yum install git-core
+
 ### 7. Finalize setting up the packages
+
     chkconfig httpd on
     chkconfig postgresql on
     chkconfig tomcat6 on
     chkconfig mysqld on
+
 # 3. Configuring the ANDS Services
 ###1. Configuring your firewall (iptables)
 
-Firewall should allow public access to the following ports `80, 8080
+Firewall should allow public access to the following ports `80, 8080`
 
 Example (*note:* test these rules thoroughly in your own environment before applying them)
 
@@ -112,6 +120,7 @@ Example (*note:* test these rules thoroughly in your own environment before appl
 *Note (Nectar Users):* Nectar also has a VM-level firewall that is configured when you launch the virtual machine. You should ensure that the applicable ports are accessible at this level too. This is configured on the Nectar Dashboard. 
 
 ### 2. Get the latest version of the ANDS Online Services:
+
     cd /var/www/html/
     git clone -b develop  git://github.com/au-research/ANDS-Online-Services.git
     cp -R ANDS-Online-Services/registry/src/ ./cosi
@@ -120,6 +129,7 @@ Example (*note:* test these rules thoroughly in your own environment before appl
     cp ./orca/global_config.sample ./orca/global_config.php
 
 ### 3. Setting up the COSI database (PostgreSQL)
+
     service postgresql initdb en_AU.UTF-8
      service postgresql start
 
@@ -136,6 +146,7 @@ Following commands are executed from the postgres shell:
      GRANT ALL ON DATABASE dbs_cosi TO dba;
 
      \q
+
 Now import the DB files:
 
      psql -d dbs_cosi -f /var/www/html/ANDS-Online-Services/registry/db/release8/dbs_cosi_full.sql
