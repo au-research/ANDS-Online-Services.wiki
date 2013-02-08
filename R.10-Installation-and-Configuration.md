@@ -15,7 +15,7 @@ otherwise edit the config file and disable it:
 
     nano -c /etc/selinux/config
 
-set `SELINUX=disabled` and restart the machine `shutdown -r now
+set `SELINUX=disabled` and restart the machine `shutdown -r now`
 
 ### 3. Install EPEL/REMI RPM
 
