@@ -1,4 +1,5 @@
 # Release 10.1 - Changelog
+`DRAFT ONLY - Discussion purposes only`
 
 Release 10.1 is a small service release to address some performance issues and minor issues raised after Release 10. It includes some new features including the ability to export records using an experimental Thompson Reuters DCI crosswalk and annotated RIF-CS (extRif) as well as a replacement for the "Publish My Data" tool for AAF logged-in users. 
 
