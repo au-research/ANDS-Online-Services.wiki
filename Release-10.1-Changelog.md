@@ -1,4 +1,7 @@
 # Release 10.1 - Changelog
+
+Release 10.1 is a small service release to address some performance issues and minor issues raised after Release 10. It includes some new features including the ability to export records using an experimental Thompson Reuters DCI crosswalk and annotated RIF-CS (extRif) as well as a replacement for the "Publish My Data" tool for AAF logged-in users. 
+
 ---
 
 ### ANDS Collections Registry (Add Registry Object screens)
@@ -76,4 +79,3 @@
 - Allowed ANDS Online Services to be configured for environment-specific display (i.e. named environments and visually identifiable environments such as "Test" and/or "Demo")
 - Enabled configurable email notifications to ANDS administrators when a software error occurs
 - First cut at Puppet scripts to automatically deploy ANDS Online Services to a VM (such as a Nectar node) (see /arms/misc/)
-
