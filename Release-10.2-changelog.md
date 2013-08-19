@@ -2,13 +2,13 @@ Service Release 10.2 provides a complete rewrite of the remaining legacy user in
 
 ---
 
-**Installation of this upgrade requires:**
+**Installation of this upgrade:**
 - update the arms/src codebase (`git fetch && git rebase origin/master`)
-- installation of the new dbs_roles database (installation: see `arms/db/`)
-- changes to the global_config.php (see sample)
-- changes to .htaccess file (see sample)
+- install the new dbs_roles database (see `arms/db/`)
+- update `./global_config.php` (see sample)
+- update `./.htaccess`  (see sample)
 - move the spotlight and topics assets files to their new location in `./assets/shared/`
-- chmod `./assets/uploads` to provide write access to the web server user
+- `chmod 775 ./assets/uploads` to provide write access to the web server user
 
 ---
 
