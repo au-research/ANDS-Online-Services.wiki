@@ -2,6 +2,16 @@ Service Release 10.2 provides a complete rewrite of the remaining legacy user in
 
 ---
 
+**Installation of this upgrade requires:**
+- update the arms/src codebase (`git fetch && git rebase origin/master`)
+- installation of the new dbs_roles database (installation: see `arms/db/`)
+- changes to the global_config.php (see sample)
+- changes to .htaccess file (see sample)
+- move the spotlight and topics assets files to their new location in `./assets/shared/`
+- chmod `./assets/uploads` to provide write access to the web server user
+
+---
+
 ### ANDS Registry - ORCID
 - Implemented an experimental interface for export of RIFCS collection records to ORCID using OAuth and the ORCID APIs (requires API registration, ANDS-only software feature) (`/registry/orcid/`)
 - Works that have been exported to ORCID will be tagged so that the user is aware of which works already exist within their ORCID profile
@@ -54,12 +64,3 @@ Service Release 10.2 provides a complete rewrite of the remaining legacy user in
 - Use of the `ANDS-Online-Services/registry/` codebase (including COSI/ORCA/PIDS) is now deprecated 
 - A new `src/.../apps` application has been created as a placeholder for non-registry functionality which currently resides in `src/registry/`. Some of these applications have been moved. 
 - Shared dependencies (such as the spotlight/topic page assets) are now in `/assets/shared`. Shared code libraries reside in the `src/engine/` directory.
-
-
-
-**Installation of this upgrade requires:**
-- installation of the new dbs_roles database (installation: see `arms/db/`)
-- changes to the global_config.php (see sample)
-- changes to .htaccess file (see sample)
-- move the spotlight and topics assets files to their new location in `./assets/shared/`
-- chmod `./assets/uploads` to provide write access to the web server user
