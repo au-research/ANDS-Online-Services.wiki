@@ -14,8 +14,9 @@ Service Release 10.3 provides ...
 
 ### ANDS Registry - Widget Library
 - Added new Widget Library portal for all of ANDS's reusable web widgets
-- Added an automatic versioning and Zip library to ensure download is created on-the-fly, with latest source
-- Added README and minified javascript library to widget downloads 
+  - Added an automatic versioning and Zip library to ensure download is created on-the-fly, with latest source
+  - Added README and minified javascript library to widget downloads 
+- refactored ORCID lookup widget to add significant customisation options and remove dependency on bootstrap and proxy
 
 ### ANDS Registry - General
 - Fixed typos in Data Source errors (CC-689)
