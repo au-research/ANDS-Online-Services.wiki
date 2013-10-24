@@ -10,15 +10,15 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 
 ---
 
-### ANDS Developer Toolbox
+### ANDS Developer Toolbox (CC-633)
 - Created a new `/developers/` application to house documentation specific to reuse of ANDS software
-- Documented all widgets with examples, use cases, screenshots, downloads
-- Documented all web services APIs with examples, architectures, query responses, etc. 
+- Documented all widgets with examples, use cases, screenshots, downloads 
+- Documented all web services APIs with examples, architectures, query responses, etc.
 
 
 ### ANDS Registry - Web Services
 - Added support for extRif to be downloaded from `/getExtRif/` REST API
-- Added a new `/getGrants/` API to query information related to NHMRC & ARC grants
+- Added a new `/getGrants/` API to query information related to NHMRC & ARC grants (CC-547)
 - Changed some of the default configuration parameters for Collection Registry API
 - Added a new branded HTML front-end to the Vocabulary Service
 - Redesigned the entire Vocabulary Service API to provide consistency
@@ -43,7 +43,7 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 - Fix reverse relationship mapping for `isParticipantIn`
 
 
-### ANDS "Theme Pages" - Beta release
+### ANDS "Theme Pages" - Beta release (CC-496)
 - Added `theme_cms` to `Registry-Contrib` and compatibility libraries into `Registry-Core`'s portal app
 - Added various capabilities to search library to support boosting and sorting by tag
 
@@ -58,14 +58,16 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 - Added record description to `<meta>` element of RDA view pages
 - Fix ANDS Suggested Links failing if subject contained special characters 
 - Fix 404 errors when accessing records through `/view/?key=` where the key contains special characters
-- Reinstate "Share Button" functionality on Research Data Australia
+- Fix "Share Button" alignment on Research Data Australia (CC-670)
 - Fix wording on RDA contributor pages and advanced search (CC-642)
-
+- Fix the display of 4 digit existenceDates in Research Data Australia (CC-673)
+- Fix arbitrary hyphenation of paragraphs in some versions of Firefox (CC-674)
+- Remove "Unknown" being displayed as in Access Rights in RDA (CC-700)
 
 ### Other (Miscellaneous) 
-- Updated the NHMRC crosswalk to fix some consistency issues (CC-659)
+- Updated the NHMRC crosswalk to fix some consistency issues (CC-659) (CC-547)
 - Documented a "business as usual" update process for NHMRC grant data (CC-552)
-- Added a preliminary statistics interface for registry trend analysis and business intelligence 
+- Added a preliminary statistics interface for registry trend analysis and business intelligence (CC-633)
 - Setup a new Developer Community Forum
 
 
