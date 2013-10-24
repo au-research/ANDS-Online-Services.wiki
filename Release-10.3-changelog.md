@@ -10,10 +10,10 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 
 ---
 
-### ANDS Developer Toolbox (CC-633)
-- Created a new `/developers/` application to house documentation specific to reuse of ANDS software
+### ANDS Developer Toolbox
+- Created a new `/developers/` application to house documentation specific to reuse of ANDS software (CC-633)
 - Documented all widgets with examples, use cases, screenshots, downloads 
-- Documented all web services APIs with examples, architectures, query responses, etc.
+- Documented all web services APIs with examples, architectures, query responses, etc. 
 
 
 ### ANDS Registry - Web Services
@@ -43,9 +43,9 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 - Fix reverse relationship mapping for `isParticipantIn`
 
 
-### ANDS "Theme Pages" - Beta release (CC-496)
-- Added `theme_cms` to `Registry-Contrib` and compatibility libraries into `Registry-Core`'s portal app
-- Added various capabilities to search library to support boosting and sorting by tag
+### ANDS "Theme Pages" - Beta release
+- Added `theme_cms` to `Registry-Contrib` and compatibility libraries into `Registry-Core`'s portal app (CC-496)
+- Added various capabilities to search library to support boosting and sorting by tag 
 
 
 ### Research Data Australia - General
