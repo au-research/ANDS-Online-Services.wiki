@@ -15,10 +15,15 @@ Service Release 10.3 provides ...
 - Documented all widgets with examples, use cases, screenshots, downloads
 - Documented all web services APIs with examples, architectures, query responses, etc. 
 
+
 ### ANDS Registry - Web Services
 - Added support for extRif to be downloaded from `/getExtRif/` REST API
 - Added a new `/getGrants/` API to query information related to NHMRC & ARC grants
 - Changed some of the default configuration parameters for Collection Registry API
+- Added a new branded HTML front-end to the Vocabulary Service
+- Redesigned the entire Vocabulary Service API to provide consistency
+- Added `skos:collection` support to the Vocabulary Service 
+
 
 ### ANDS Registry - Widget Library
 - Added new Widget Library portal for all of ANDS's reusable web widgets
@@ -26,19 +31,25 @@ Service Release 10.3 provides ...
    - Added minified CSS and javascript to widget downloads 
 - refactored ORCID lookup widget to add significant customisation options and remove dependency on bootstrap and proxy
 - refactored Registry Search widget to add significant customisation options and remove dependency on bootstrap
+- added loose collection query support to the vocab widget (`skos:collection`)
+
 
 ### ANDS Registry - General
+- Add Registry Object screen now supports more specific drop-downs on relation types, based on the class of each object in the relationship
 - Fixed typos in Data Source errors (CC-689)
 - Staff Members can now revert Submitted for Assessment records to Draft (CC-603)
 - Improve performance of `getUnEnriched()` call in Registry Maintenance scripts
 - Fix a `z-index` issue on Manage My Records dropdown
- 
+- Fix reverse relationship mapping for `isParticipantIn`
+
+
 ### ANDS "Theme Pages" - Beta release
 - Added `theme_cms` to `Registry-Contrib` and compatibility libraries into `Registry-Core`'s portal app
 - Added various capabilities to search library to support boosting and sorting by tag
 
 
 ### Research Data Australia - General
+- Implemented Phase 1 of Duplicate Record processing (relationships between records with shared identifiers will be shared in the Connections area of RDA) (CC-659)
 - Added an friendlier error handler page to RDA
 - Fixed email notifications on all uncaught Exceptions in production mode
 - Changed the DISSRTE logo to reflect renaming of Department
@@ -46,6 +57,16 @@ Service Release 10.3 provides ...
 - Added record title to `<title>` element of RDA view pages
 - Added record description to `<meta>` element of RDA view pages
 - Fix ANDS Suggested Links failing if subject contained special characters 
+- Fix 404 errors when accessing records through `/view/?key=` where the key contains special characters
+- Reinstate "Share Button" functionality on Research Data Australia
+- Fix wording on RDA contributor pages and advanced search (CC-642)
+
+
+### Other (Miscellaneous) 
+- Updated the NHMRC crosswalk to fix some consistency issues (CC-659)
+- Documented a "business as usual" update process for NHMRC grant data (CC-552)
+- Added a preliminary statistics interface for registry trend analysis and business intelligence 
+- Setup a new Developer Community Forum
 
 
 ### Software Structure
