@@ -1,4 +1,4 @@
-Service Release 10.3 provides significant improvements to the reusability of ANDS Software, including a new Developer Toolbox (containing extensive documentation of ANDS widgets and Web Services) and an overhaul of the installation, configuration and community contribution framework of the open source registry software. Further, this update includes a substantial rewrite of our vocabulary service infrastructure and improvements to the SEO-friendliness of the portal (Research Data Australia). This service release also includes more than 20 minor bug fixes. 
+Service Release 10.3 provides significant improvements to the reusability of ANDS Software, including a new Developer Toolbox (containing extensive documentation of ANDS widgets and Web Services) and an overhaul of the installation, configuration and community contribution framework of the open source registry software. Further, this update includes a substantial rewrite of our vocabulary service infrastructure, a new "Research Grants API" and improvements to the SEO-friendliness of the portal (Research Data Australia). This service release also includes more than 20 minor bug fixes. 
 
 ---
 
