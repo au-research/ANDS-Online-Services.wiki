@@ -12,13 +12,13 @@ Service Release 10.3 provides significant improvements to the reusability of AND
 
 ### ANDS Developer Toolbox
 - Created a new `/developers/` application to house documentation specific to reuse of ANDS software (CC-633)
-- Documented all widgets with examples, use cases, screenshots, downloads 
-- Documented all web services APIs with examples, architectures, query responses, etc. 
 - Added new Widget Library portal for all of ANDS's reusable web widgets
    - Added an automatic versioning and Zip library to ensure download is created on-the-fly, with latest source
    - Added minified CSS and javascript to widget downloads 
 - refactored ORCID lookup widget to add significant customisation options and remove dependency on bootstrap and proxy
 - refactored Registry Search widget to add significant customisation options and remove dependency on bootstrap
+- Documented all widgets with examples, use cases, screenshots, downloads 
+- Documented all web services APIs with examples, architectures, query responses, etc. 
 - added loose collection query support to the vocab widget (`skos:collection`)
 
 
