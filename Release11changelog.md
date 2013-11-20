@@ -24,14 +24,6 @@ Highlights of R11 include:
 
 ---
 
-### ANDS Registry 
-- add a new "Recently Modified Records" panel to the registry dashboard to ease navigation
-- added "view more" capability to Record View screen to enable the viewing of additional inferred related object links (if the record has more than 20) (CC-621)
-- removed incorrect error message being displayed when adding an electronic email address (CC-645)
-- fixed missing button to remove existenceDate elements on Add Record screens (CC-663)
-- updated the reverse mappings for "isParticipantIn" relationships across the registry (CC-624)
-- improved registry front-end performance, add a new `grunt build` step to deployment which compresses the shared images, javascript and stylesheet files throughout the Registry
-
 
 ### RIF-CS v1.5 Support
 - updated Schema and Schema documentation to reflect new element changes (CC-651)
@@ -41,10 +33,13 @@ Highlights of R11 include:
 - update ORCID wizard tool to include importing based on RelatedInfo relationships (CC-658)
 
 
-### ANDS Cite My Data Service
-- added ability to authenticate with the service via a shared token (using HTTP Authentication headers or POST data) (CC-703)
-- changed internal format for describing IP ranges; added proper CIDR support
-- added a management interface for the creation/modification of CMD user accounts (CC-691)
+### ANDS Registry - General
+- add a new "Recently Modified Records" panel to the registry dashboard to ease navigation
+- added "view more" capability to Record View screen to enable the viewing of additional inferred related object links (if the record has more than 20) (CC-621)
+- removed incorrect error message being displayed when adding an electronic email address (CC-645)
+- fixed missing button to remove existenceDate elements on Add Record screens (CC-663)
+- updated the reverse mappings for "isParticipantIn" relationships across the registry (CC-624)
+- improved registry front-end performance, add a new `grunt build` step to deployment which compresses the shared images, javascript and stylesheet files throughout the Registry
 
 
 ### ANDS Registry - Web Services
@@ -61,6 +56,14 @@ Highlights of R11 include:
 - Added a new "Bulk Tagging" tool for management of tags en-masse (`apps/theme_cms/bulk_tag`) (CC-729/CC-496)
 - Added new front-end on Portal for viewing Theme Pages (see "Themes" link on RDA) (CC-677/CC-496)
 - Added theme page details to search index (theme pages will be highlighted in search results to promote visibility)
+
+
+
+### ANDS Cite My Data Service
+- added ability to authenticate with the service via a shared token (using HTTP Authentication headers or POST data) (CC-703)
+- changed internal format for describing IP ranges; added proper CIDR support
+- added a management interface for the creation/modification of CMD user accounts (CC-691)
+
 
 
 ### Services over Data Pilot
