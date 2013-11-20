@@ -1,12 +1,14 @@
-Release 11 is a major release, adding support for the latest version of the RIF-CS schema, updates to the relationship model, enhanced navigation and browsing tools in the Research Data Australia portal and improved security for our Cite My Data service, as well as several other performance and bug fixes. 
+## Technical Changelog
+The final major release for 2013 includes the annual RIF-CS schema changes, enhanced browsing tools and connections in the Research Data Australia portal, improvements to the Cite My Data service, as well as several other performance tweaks and bug fixes.
 
 Highlights of R11 include:
-- support for the latest version of the RIF-CS schema ([version 1.5](http://ands.org.au/resource/rif-cs.html)) which enhances the [the relatedInfo element](http://ands.org.au/resource/rifcs_updates.html#1.5) (to support linking of records and publications by identifiers) and adds a number of new vocabulary terms
-- significant improvement to the browsing experience in Research Data Australia through our newly improved "Theme Pages" (previously "Topics") and a new feature-rich Content Management System
-- new optional authentication layer to the Cite My Data service to enable DOI Service authentication without IP range restrictions
-- support for data download links and service integration for pilot participants
-- updates to Thomson Reuters DCI crosswalk to address pilot user feedback
-- various other performance tweaks and bug fixes
+- Support for the latest version of the RIF-CS schema ([version 1.5](http://ands.org.au/resource/rif-cs.html)) which enhances [the relatedInfo element](http://ands.org.au/resource/rifcs_updates.html#1.5) to support linking of records and publications by identifiers.
+- A number of new RIF-CS vocabulary terms.
+- Significant improvement to the browsing experience in Research Data Australia through our newly improved
+- "Theme Pages" (previously "Topics") and a new feature-rich Content Management System.
+- New optional authentication layer to the Cite My Data service to enable DOI Service authentication without the need for IP addresses.
+- Experimental support for data download links and service integration for pilot participants.
+- Updates to Thomson Reuters DCI crosswalk to address pilot user feedback.
 
 
 
