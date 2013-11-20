@@ -15,8 +15,8 @@ Highlights of R11 include:
 - add new tables to registry database (`etc/db/mysql/dbs_registry_r10.3_to_r11_incr.sql`)
 - update SOLR schema to R11 (check `etc/misc/solrschema_r11.xml`)
 - reindex registry contents (via the `maintenance` dashboard) (no need to re-enrich, index is sufficient)
-- (_optional_) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or `git fetch && git rebase origin/master`)
-- (_optional_) create the directory `assets/shared/theme_pages/` and make it writeable by web server
+- (optional) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or `git fetch && git rebase origin/master`)
+- (optional) create the directory `assets/shared/theme_pages/` and make it writeable by web server
 ---
 
 ### ANDS Registry 
