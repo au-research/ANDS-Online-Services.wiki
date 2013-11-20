@@ -17,6 +17,7 @@ Highlights of R11 include:
 - reindex registry contents (via the `maintenance` dashboard) (no need to re-enrich, index is sufficient)
 - (optional) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or `git fetch && git rebase origin/master`)
 - (optional) create the directory `assets/shared/theme_pages/` and make it writeable by web server
+
 ---
 
 ### ANDS Registry 
