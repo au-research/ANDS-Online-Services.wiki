@@ -40,3 +40,4 @@ The first major release for 2014 includes enhanced searching and connections in 
 - Updated Title and Meta tags for Contributor pages in RDA (CC-760).
 - Bulk Tagging: Display records on pagination reset (CC-760).
 - Browse by Map Coverage button from RDA Home page results in map with no data fixed (CC-760).
+- changes to ORCID widget to allow for enhanced formatting (CC-760)
