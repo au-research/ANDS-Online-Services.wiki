@@ -17,7 +17,6 @@ The first major release for 2014 includes enhanced searching and connections in 
 - update SOLR schema to R12 (check etc/misc/solrschema_r12.xml)
 - reindex registry contents (via the maintenance dashboard) (no need to re-enrich, index is sufficient)
 - (optional) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or git fetch && git rebase origin/master)
-- (optional) create the directory assets/shared/theme_pages/ and make it writeable by web server
 
 ## ANDS Registry - General
 - Cite My Data Broken Link Report (CC-459).
