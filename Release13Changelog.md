@@ -2,7 +2,9 @@
 The second major release for 2014 includes ..........., as well as several other performance tweaks and bug fixes.
 
 ## Highlights of R13 include:
-- 
+- Implementation of an export to Endnote function from view pages
+- Rewrite of the Data Source Settings page of ANDS Registry 
+- Rewrite of the ANDS Harvester software
 
 
 ---
