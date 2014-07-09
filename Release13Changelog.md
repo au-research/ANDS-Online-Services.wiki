@@ -2,10 +2,9 @@
 The second major release for 2014 includes a rewrite of the ANDS Harvester software,a rewrite of the Data Source Settings page of ANDS Registry and new and improved data citation export functionality, as well as several other performance tweaks and bug fixes.
 
 ## Highlights of R13 include:
-- Implementation of an export to Endnote function from view pages
 - Rewrite of the Data Source Settings page of ANDS Registry 
 - Rewrite of the ANDS Harvester software
-
+- Implementation of an export to Endnote function from view pages
 
 ---
 **Installation of this upgrade:**
