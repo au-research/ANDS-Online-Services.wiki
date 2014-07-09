@@ -9,10 +9,13 @@ The second major release for 2014 includes a rewrite of the ANDS Harvester softw
 ---
 **Installation of this upgrade:**
 - update the ANDS-Registry-Core codebase (either fetch latest tarball or git fetch && git rebase origin/master)
-- update the ANDS-
+- update the ANDS-Harvester codebase
+- install python 
 - update registry database (etc/db/mysql/dbs_registry_r12_r13_incr.sql)
 - update SOLR schema to R12 (check etc/misc/solrschema_r13.xml)
 - reindex registry contents (via the maintenance dashboard) (no need to re-enrich, index is sufficient)
+- run harvest update script  (via the maintenance dashboard) 
+- run datasource update script  (via the maintenance dashboard) 
 - (optional) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or git fetch && git rebase origin/master)
 
 ## ANDS Registry - General
