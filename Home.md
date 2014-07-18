@@ -2,7 +2,7 @@ ANDS Online Services Documentation
 ==================================
 
 ## Recent Changelogs / Technical Release Notes ##
-
+* [Release 13](wiki/Release13Changelog)
 * [Release 12](wiki/Release12Changelog)
 * [Release 11.1](wiki/Release11.1Changelog)
 * [Release 11](wiki/Release11Changelog) 
