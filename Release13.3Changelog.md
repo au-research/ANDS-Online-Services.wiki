@@ -11,7 +11,6 @@ This minor release for 2014 includes an upgrade of the RIF-CS Java API and sever
 ---
 **Installation of this upgrade:**
 - update the ANDS-Registry-Core codebase (either fetch latest tarball or git fetch && git rebase origin/master) 
-- install and configure the ANDS-Harvester codebase 
 - update statistics database (etc/db/mysql/dbs_statistics_r13_r13.3_incr.sql)
 - (optional) update the ANDS-Registry-Contrib codebase (either fetch latest tarball or git fetch && git rebase origin/master)
 
