@@ -17,6 +17,7 @@ This final major release for 2014 includes RIF-CS v1.6.
 
 ---
 **Installation of this upgrade:**
+NOTE: As of Release 14 the Core Repository now contains the Contrib (apps) repository.
 - Update the ANDS-Registry-Core codebase (either fetch latest tarball or `git fetch && git rebase origin/master`) 
 - Update statistics database (`etc/db/mysql/dbs_statistics_r13.3_r14.sql`)
 - (optional) Update the ANDS-RIFCS-API codebase (either fetch latest tarball or git fetch && git rebase origin/master)
