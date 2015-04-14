@@ -7,7 +7,6 @@ The First major release for 2015.
 
 - My RDA, where a registered user can save searches and bookmark records of interest
 - Improved workflow to search, refine, appraise and get data
-- Enhanced geospatial (map) searches and search results
 - New focus on open data
 - More advanced search including Boolean
 - New grants sub-portal  
