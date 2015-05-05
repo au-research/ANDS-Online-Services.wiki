@@ -1,5 +1,5 @@
 ## Technical Changelog
-A minor release for to update release 15. 
+This minor release updates version 15. 
 
 ## Highlights of R15.1 include:
 
