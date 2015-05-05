@@ -8,7 +8,6 @@ A minor release for to update release 15.
 This service release includes the following Research Data Australia changes:
 
 **Search/Filters:**
-
 - Fixed bug with search results when a Time Period filter is removed
 - Changed ‘Unknown’ in search filter values to ‘Other’
 - Added Global Change Master Directory (GCMD) keywords to Subject Vocabs dropdown
@@ -24,17 +23,19 @@ This service release includes the following Research Data Australia changes:
 
 **Record View page:**
 
- - Fixed bug where spatial text was not displayed for Draft records in the Research Data Australia preview
+- Fixed bug where spatial text was not displayed for Draft records in the Research Data Australia preview
 - Fixed bug with Online Service URLs in the Go To Data Provider slide down
 - Fixed bug with relations displaying on grant view page
 - Added researches encoded in the 'relatedInfo' element of grant records to the Grants and Projects search results
+
 **Contributor Pages:**
- - Added a link to view all Group records from a Contributor page
- - Fixed bug with Contributor Logo upload in IE9
+- Added a link to view all Group records from a Contributor page
+- Fixed bug with Contributor Logo upload in IE9
 - Minor updates to Contributor page display
 - Fixed bug with Help navigation when in the Contributor Page CMS
- - Added navigation confirmation message to prevent users losing unsaved changes in the Contributor CMS
- - Removed Contributor Page settings from the Data Source Account Settings page
+- Added navigation confirmation message to prevent users losing unsaved changes in the Contributor CMS
+- Removed Contributor Page settings from the Data Source Account Settings page
+
 **MyRDA:**
 - Added sort options to the Saved Records table in MyRDA
 - Added record class icons to saved records in MyRDA
