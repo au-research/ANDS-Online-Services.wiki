@@ -7,13 +7,18 @@ A minor release for to update release 15.
 
 This service release includes the following Research Data Australia changes:
 
--Search/Filters:
-Fixed bug with search results when a Time Period filter is removed
-Changed ‘Unknown’ in search filter values to ‘Other’
-Added Global Change Master Directory (GCMD) keywords to Subject Vocabs dropdown
-Added a processing icon to indicate a vocabulary is loading on the Advanced Search Subjects filter
-Fix a bug in Advanced Search where query terms were not displaying on the Review tab
--Search Results page:
+**Search/Filters:**
+-Fixed bug with search results when a Time Period filter is removed
+
+-Changed ‘Unknown’ in search filter values to ‘Other’
+
+-Added Global Change Master Directory (GCMD) keywords to Subject Vocabs dropdown
+
+-Added a processing icon to indicate a vocabulary is loading on the Advanced Search Subjects filter
+
+-Fix a bug in Advanced Search where query terms were not displaying on the Review tab
+
+**Search Results page:**
 Added information text with the Access and Licence filters on the Search Results page
 Fixed bug with DOI export to EndNote
 Updated the sort option ‘Date Added’ with an icon to indicate direction
