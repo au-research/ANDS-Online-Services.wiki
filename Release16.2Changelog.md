@@ -8,7 +8,7 @@ This service release implements minor bug fixes and usability enhancements to Re
 This service release includes the following Research Data Australia changes:
 
 - Fixed an issue where some relatedInfo values are not displaying in RDA's record view page 
-- Fixed the recommended citation in RDA where it displays the last modified date instead of creation date. This issue does not affect recommended citation from citationInfo 
+- Fixed the recommended citation in RDA where it displays current year instead of publication date. This issue does not affect recommended citation from citationInfo 
 - Fixed the display of encoded HTML in accessRights element 
 - Corrected the broken links found in Services and Tools theme page 
 - Enhanced the display of long Contributor names/titles in 'Who Contributes to RDA'
