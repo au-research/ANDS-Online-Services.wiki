@@ -1,7 +1,7 @@
 ## Technical Changelog
 The first major release for 2016 includes ......... 
 
-## Highlights of R18 include:
+## Highlights of R19 include:
 
 **Research Data Australia (RDA)**
 - R
