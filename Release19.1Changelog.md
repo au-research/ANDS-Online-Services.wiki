@@ -6,7 +6,6 @@ This service release includes a number of  Research Data Australia (RDA), Resear
 - Change the view of the RVA portal concepts in the browse/navigation tree to display alphabetically (CC-1714)
 
 **Research Data Australia:**
-- Correct the display of theme page badge for 'open data' (CC-1727)
 - Minor update to the text on 'Explore Grants and Projects home page  (CC-1733)
 - Fix the issue with the display of reverse primary record relationships (CC-1679)
 - Fix the issue with RDA record import tool wherein the electronic URL is not included during import (CC-1680)
@@ -38,7 +37,7 @@ This service release includes a number of  Research Data Australia (RDA), Resear
 
   The earlier Research Grants API is deprecated but will remain in place temporarily fro six months to give sufficient time for systems which use the Research Grants API to be modified to use the Research Activity API instead. Please contact services@ands.org.au if you have any concerns or queries.
 
-- Develop an Activities Lookup Widget to align with new Research Activities service (CC-1686)
+- Develop an Activities Lookup Widget to align with new Research Activities API (CC-1686)
 - DCI Preview Tool update (CC-1626) 
 
 ---
