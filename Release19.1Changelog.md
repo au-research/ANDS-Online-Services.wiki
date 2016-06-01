@@ -32,11 +32,11 @@ This service release includes a number of  Research Data Australia (RDA), Resear
 
   Usage: http://researchdata.ands.org.au/api/v2.0/registry/activities?api_key={apiKey}&{params}
 
-...The parameters available with this API are detailed in the documentation at http://developers.ands.org.au/services/research-activity-api/. They include title, identifier, description, subject, researcher, institution, funder and more as well as allowing results to be filtered by type (grant, project, program) and status (active, closed, pending). It also supports incremental harvesting using the parameters addedSince and modifiedSince.
+  The parameters available with this API are detailed in the documentation at http://developers.ands.org.au/services/research-activity-api/. They include title, identifier, description, subject, researcher, institution, funder and more as well as allowing results to be filtered by type (grant, project, program) and status (active, closed, pending). It also supports incremental harvesting using the parameters addedSince and modifiedSince.
 
-...The response format is JSON and details are in the documentation which also includes some query examples.
+  The response format is JSON and details are in the documentation which also includes some query examples.
 
-...The earlier Research Grants API is deprecated but will remain in place temporarily fro six months to give sufficient time for systems which use the Research Grants API to be modified to use the Research Activity API instead. Please contact services@ands.org.au if you have any concerns or queries.
+  The earlier Research Grants API is deprecated but will remain in place temporarily fro six months to give sufficient time for systems which use the Research Grants API to be modified to use the Research Activity API instead. Please contact services@ands.org.au if you have any concerns or queries.
 
 - Develop an Activities Lookup Widget to align with new Research Activities service (CC-1686)
 - DCI Preview Tool update (CC-1626) 
