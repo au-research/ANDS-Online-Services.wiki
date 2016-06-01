@@ -28,9 +28,9 @@ This service release includes a number of  Research Data Australia (RDA), Resear
 **APIs, Widgets and Tools:**
 - A new API, the Research Activity API, has been added to this release of RDA. It supersedes the existing Research Grants API. (CC-1169)
 
-...This API provides machine access to the research activity information aggregated in RDA from grant information supplied by multiple research funders and project descriptions supplied by universities, research institutions and agencies. The contents can be explored at http://researchdata.ands.org.au/grants
+..*This API provides machine access to the research activity information aggregated in RDA from grant information supplied by multiple research funders and project descriptions supplied by universities, research institutions and agencies. The contents can be explored at http://researchdata.ands.org.au/grants
 
-...Usage: http://researchdata.ands.org.au/api/v2.0/registry/activities?api_key={apiKey}&{params}
+..*Usage: http://researchdata.ands.org.au/api/v2.0/registry/activities?api_key={apiKey}&{params}
 
 ...The parameters available with this API are detailed in the documentation at http://developers.ands.org.au/services/research-activity-api/. They include title, identifier, description, subject, researcher, institution, funder and more as well as allowing results to be filtered by type (grant, project, program) and status (active, closed, pending). It also supports incremental harvesting using the parameters addedSince and modifiedSince.
 
