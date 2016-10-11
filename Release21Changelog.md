@@ -23,4 +23,13 @@ The third major release for 2016 implements a number of  Research Vocabularies A
 
 **Installation of this upgrade:**
 - update the ANDS-Registry-Core codebase (either fetch latest tarball or git fetch && git rebase origin/master) 
-- update registry database (dbs_registry_r19.1_to_r20_incr.sql)
+
+`cd applications/api`
+
+`composer install`
+
+`composer dump-autoload --optimize`
+
+- Run database script dbs_registry_r20_to_r21_incr.sql 
+- Run database script dbs_dois_r20_to_r21_incr.sql
+- Update ElasticSearch doi_api mappings
