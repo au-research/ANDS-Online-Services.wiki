@@ -33,3 +33,5 @@ The third major release for 2016 implements a number of  Research Vocabularies A
 - Run database script dbs_registry_r20_to_r21_incr.sql 
 - Run database script dbs_dois_r20_to_r21_incr.sql
 - Update ElasticSearch doi_api mappings
+
+For more information on Release 21 please refer to the [Technical Updates page on the ANDS Website](http://www.ands.org.au/online-services/technical-updates). 
