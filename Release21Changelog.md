@@ -8,7 +8,7 @@ The third major release for 2016 implements a number of  Research Vocabularies A
 * Enhancement to DOI service architecture and design
  * The DOI service API has been refactored to incorporate new functionality and to provide a better platform for future enhancements. The service endpoint URLs for the updated API are new but replicate the existing endpoints.
  * While the existing endpoints will continue to work, ANDS wishes to decommission these in 2017. Our clients are recommended to move to the new endpoint URLs as soon as feasible.
- * The ANDS DOI documentation will be updated to reflect this change.
+ * The [ANDS DOI Cite My Data documentation](https://documentation.ands.org.au/display/DOC/DOI+M2M+Service+Technical+Details) will be updated to reflect this change.
 * Implementation of support for DataCite Schema v4.0
  * The manual minting interface will be updated to support the new version.
  * The DOI machine-to-machine service will also be updated to support v4.0.
