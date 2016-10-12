@@ -19,7 +19,7 @@ The [ANDS DOI Cite My Data documentation](https://documentation.ands.org.au/disp
 
 
 **Research Vocabularies Australia (RVA)**
-* Addition of 'global' IRI mapping service/API to RVA. Details of the service are documented in the [Research Vocabularies Australia documentation](https://documentation.ands.org.au/display/DOC/Resource+IRI+resolution+service)
+* Addition of 'global' IRI mapping service/API to RVA. Details of the service can be found in the [Research Vocabularies Australia documentation](https://documentation.ands.org.au/display/DOC/Resource+IRI+resolution+service)
 
 
 **Installation of this upgrade:**
