@@ -35,4 +35,4 @@ The [ANDS DOI Cite My Data documentation](https://documentation.ands.org.au/disp
 - Run database script dbs_dois_r20_to_r21_incr.sql
 - Update ElasticSearch doi_api mappings
 
-For more information on Release 21 please refer to the [Technical Updates page on the ANDS Website](http://www.ands.org.au/online-services/technical-updates). 
+For more information on Release 21 please refer to the [Technical Updates page on the ANDS Website](http://www.ands.org.au/online-services/technical-updates/release-details). 
