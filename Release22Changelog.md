@@ -28,6 +28,7 @@ The list of  impact and requirements is  available [here](http://www.ands.org.au
 composer install && composer dump-autoload --optimize
 cd applications/api
 composer install && composer dump-autoload --optimize
+```
 
 - Run database script dbs_registry_r21_to_r22_incr.sql 
 
