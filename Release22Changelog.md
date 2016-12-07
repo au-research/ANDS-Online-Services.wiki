@@ -3,9 +3,6 @@ The 4th and final major release for 2016 implements a number of enhancements to 
 
 ## Highlights of R22 include:
 
-**Research Data Australia**
-* Update the ordering of related people in the title bar of collection records so that principal investigators are displayed first
-
 **Research Vocabularies Australia**
 * Migrate RVA editor to PoolParty Release 5.6
 * Update RVA Toolkit to work with PoolParty Release 5.6
@@ -18,6 +15,9 @@ The 4th and final major release for 2016 implements a number of enhancements to 
 
 **DOI (Cite My Data) service**
 * Implement solution to security vulnerability in Cite My Data service
+
+**Research Data Australia**
+* Update the ordering of related people in the title bar of collection records so that principal investigators are displayed first
 
 The list of  impact and requirements is  available [here](http://www.ands.org.au/online-services/technical-updates/release-details).  For any comments or questions, please email services@ands.org.au. Thank you.
 
