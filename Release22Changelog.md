@@ -24,14 +24,11 @@ The list of  impact and requirements is  available [here](http://www.ands.org.au
 **Installation of this upgrade:**
 - update the ANDS-Registry-Core codebase (either fetch latest tarball or git fetch && git rebase origin/master) 
 
-`cd applications/api`
-
-`composer install`
-
-`composer dump-autoload --optimize`
+```
+composer install && composer dump-autoload --optimize
+cd applications/api
+composer install && composer dump-autoload --optimize
 
 - Run database script dbs_registry_r21_to_r22_incr.sql 
-- Run database script dbs_dois_r21_to_r22_incr.sql
-- Update ElasticSearch doi_api mappings
 
 For more information on Release 22 please refer to the [Technical Updates page on the ANDS Website](http://www.ands.org.au/online-services/technical-updates/release-details). 
