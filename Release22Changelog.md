@@ -1,5 +1,5 @@
 ## Technical Changelog
-The 4th and final major release for 2016 implements a number of  Research Vocabularies Australia and ANDS DOI Services enhancments. 
+The 4th and final major release for 2016 implements a number of enhancements to the ANDS Registry and Research Vocabularies Australia. 
 
 ## Highlights of R22 include:
 
@@ -30,8 +30,8 @@ The list of  impact and requirements is  available [here](http://www.ands.org.au
 
 `composer dump-autoload --optimize`
 
-- Run database script dbs_registry_r20_to_r21_incr.sql 
-- Run database script dbs_dois_r20_to_r21_incr.sql
+- Run database script dbs_registry_r21_to_r22_incr.sql 
+- Run database script dbs_dois_r21_to_r22_incr.sql
 - Update ElasticSearch doi_api mappings
 
 For more information on Release 22 please refer to the [Technical Updates page on the ANDS Website](http://www.ands.org.au/online-services/technical-updates/release-details). 
