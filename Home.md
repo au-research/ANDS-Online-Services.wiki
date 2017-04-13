@@ -7,8 +7,7 @@ ANDS Online Services Documentation
 * [Release 22](wiki/Release22Changelog)
 * [Release 21](wiki/Release21Changelog) 
 
-
-## ANDS Research Data Collection Registry Installation & Configuration Guide ##
+## ANDS Registry Installation & Configuration Guide ##
 
 https://documentation.ands.org.au/display/DOC/Registry+Software
 
