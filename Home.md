@@ -8,11 +8,9 @@ ANDS Online Services Documentation
 * [Release 21](wiki/Release21Changelog) 
 
 
-## Installation & Configuration Guide ##
+## ANDS Research Data Collection Registry Installation & Configuration Guide ##
 
-* [Installing ANDS Online Services for the first time](wiki/FirstTimeInstallation)
-* [Configuring your global_config.php](wiki/GlobalConfiguration)
-
+https://documentation.ands.org.au/display/DOC/Registry+Software
 
 ## Further Support ##
 
