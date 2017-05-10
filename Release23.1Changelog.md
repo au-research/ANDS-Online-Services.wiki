@@ -1,7 +1,7 @@
 ## Technical Changelog
-This minor release for 2017 implements a number of  bug fixes to RDA, ANDS Registry and RVA.
+This minor release for 2017 implements a number of  bug fixes to RDA and the DOI service.
 
-## Highlights of R22.1 include:
+## Highlights of R23.1 include:
 
 **Research Data Australia**
 
